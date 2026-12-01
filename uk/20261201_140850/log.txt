@@ -1,0 +1,1469 @@
+2026-12-01 14:09:36,952 - INFO - Scraping data from glide.page
+2026-12-01 14:09:37,436 - INFO - Playwright stealth browser initialized successfully
+2026-12-01 14:09:37,621 - INFO - ==================
+Processing page {'name': 'Planetary Boundaries Fresco', 'url': 'https://1erdegre.glide.page/dl/3b1bc8', 'type': 'scraper', 'filter': 'Fresque des frontières planétaires', 'id': 500}
+2026-12-01 14:10:06,817 - INFO - Found 7 elements on current page
+2026-12-01 14:10:12,401 - INFO - Collected link: https://1erdegre.glide.page/dl/3b1bc8/s/df85fa/r/cDaxkkUjQr2rAirChGrRLQ
+2026-12-01 14:10:22,667 - INFO - Collected link: https://1erdegre.glide.page/dl/3b1bc8/s/df85fa/r/dwPHj5SkRKit-Yn8rCs99A
+2026-12-01 14:10:33,109 - INFO - Collected link: https://1erdegre.glide.page/dl/3b1bc8/s/df85fa/r/a.2GK0yqHTEe.KnffmWptAA
+2026-12-01 14:10:43,613 - INFO - Collected link: https://1erdegre.glide.page/dl/3b1bc8/s/df85fa/r/33Qkvj4ES5ObcxsMt9kyzA
+2026-12-01 14:10:53,871 - INFO - Collected link: https://1erdegre.glide.page/dl/3b1bc8/s/df85fa/r/p8qeRgBEQISgH8CAYtn-5Q
+2026-12-01 14:11:04,147 - INFO - Collected link: https://1erdegre.glide.page/dl/3b1bc8/s/df85fa/r/FcvJq5koQiGVMfAwj1Gpkg
+2026-12-01 14:11:14,365 - INFO - Collected link: https://1erdegre.glide.page/dl/3b1bc8/s/df85fa/r/cOL.zbjpT6KHP-XcX59G9A
+2026-12-01 14:11:21,396 - INFO - Total links collected: 7
+2026-12-01 14:11:21,396 - INFO - 
+-> Processing https://1erdegre.glide.page/dl/3b1bc8/s/df85fa/r/cDaxkkUjQr2rAirChGrRLQ ...
+2026-12-01 14:11:31,676 - INFO - Successfully scraped https://1erdegre.glide.page/dl/3b1bc8/s/df85fa/r/cDaxkkUjQr2rAirChGrRLQ
+{
+    "id": "500-cDaxkkUjQr2rAirChGrRLQ",
+    "workshop_type": 500,
+    "title": "Online Planetary Boundaries Fresco workshop | English | with Elise & Joy",
+    "start_date": "2026-12-17T09:30:00+01:00",
+    "end_date": "2026-12-17T13:00:00+01:00",
+    "full_location": "",
+    "location_name": "",
+    "address": "",
+    "city": "",
+    "department": "",
+    "zip_code": "",
+    "country_code": "",
+    "latitude": "",
+    "longitude": "",
+    "language_code": "en",
+    "online": true,
+    "training": false,
+    "sold_out": false,
+    "kids": false,
+    "source_link": "https://1erdegre.glide.page/dl/3b1bc8/s/df85fa/r/cDaxkkUjQr2rAirChGrRLQ",
+    "tickets_link": "https://1erdegre.glide.page/dl/3b1bc8/s/df85fa/r/cDaxkkUjQr2rAirChGrRLQ",
+    "description": "Do you know the boundaries of the planet we call home?\nToday, seven of the nine planetary boundaries have been crossed, putting increasing pressure on Earth\u2019s life-support systems. To secure a safe and just future for all, we must understand how human activities interact with the Earth system --and act decisively to reduce pressures on our planet and its ecosystems.\nThe Planetary Boundaries Fresco is a 3.5-hour collaborative, science-based workshop that brings the planetary boundaries framework to life through guided discussions and an interactive card game. Together, you'll explore the processes that regulate Earth\u2019s stability, uncover how human pressures drive changes across the planet, and identify leverage points for action.\nThe workshop will take place on Thursday, December 17, from 09h30 - 13h00 CET (Amsterdam Time)\n",
+    "scrape_date": "2026-12-01T15:11:31.620237+01:00"
+}
+2026-12-01 14:11:31,681 - INFO - 
+-> Processing https://1erdegre.glide.page/dl/3b1bc8/s/df85fa/r/dwPHj5SkRKit-Yn8rCs99A ...
+2026-12-01 14:11:42,827 - INFO - Successfully scraped https://1erdegre.glide.page/dl/3b1bc8/s/df85fa/r/dwPHj5SkRKit-Yn8rCs99A
+{
+    "id": "500-dwPHj5SkRKit-Yn8rCs99A",
+    "workshop_type": 500,
+    "title": "Atelier fresque des Fronti\u00e8res plan\u00e9taires ACADEMIE DU CLIMAT PARIS",
+    "start_date": "2026-12-18T18:30:00+01:00",
+    "end_date": "2026-12-18T21:30:00+01:00",
+    "full_location": "2 Place Baudoyer 75004 PARIS (salle 1.09)\n",
+    "location_name": "Acad\u00e9mie du Climat",
+    "address": "2 Place Baudoyer",
+    "city": "Paris",
+    "department": "75",
+    "zip_code": "75004",
+    "country_code": "fr",
+    "latitude": "48.8561484",
+    "longitude": "2.3557819",
+    "language_code": "fr",
+    "online": false,
+    "training": false,
+    "sold_out": false,
+    "kids": false,
+    "source_link": "https://1erdegre.glide.page/dl/3b1bc8/s/df85fa/r/dwPHj5SkRKit-Yn8rCs99A",
+    "tickets_link": "https://1erdegre.glide.page/dl/3b1bc8/s/df85fa/r/dwPHj5SkRKit-Yn8rCs99A",
+    "description": "La fresque des fronti\u00e8res plan\u00e9taires, c\u2019est la Fresque la plus compl\u00e8te sur les enjeux environnementaux.\n\ud83c\udf0f Une mission ambitieuse : former tous les publics aux ph\u00e9nom\u00e8nes qui r\u00e9gissent la stabilit\u00e9 de notre syst\u00e8me Terre : les 9 fronti\u00e8res plan\u00e9taires !\n\ud83d\udd2c Une rigueur scientifique : l\u2019atelier se base sur les derni\u00e8res \u00e9tudes issues d\u2019organismes rigoureux et reconnus.\n\ud83e\udd1d Un format ludique et collaboratif : Un atelier de 3h pour comprendre l\u2019ensemble des sujets environnementaux.\nTout repose sur l\u2019intelligence collective et sur la participation du groupe dans la bienveillance.\nAllez viens, avan\u00e7ons ensemble, il est temps d\u2019agir ! H\u00e2te de l\u2019animer et de poursuivre l\u2019aventure tous et toutes ensemble !\nAccueil des participant-es \u00e0 partir de 18h15. D\u00e9but de l\u2019atelier 18h30 Contact si besoin 0750411719 Philippe\n",
+    "scrape_date": "2026-12-01T15:11:42.827359+01:00"
+}
+2026-12-01 14:11:42,829 - INFO - 
+-> Processing https://1erdegre.glide.page/dl/3b1bc8/s/df85fa/r/a.2GK0yqHTEe.KnffmWptAA ...
+2026-12-01 14:11:50,713 - INFO - Successfully scraped https://1erdegre.glide.page/dl/3b1bc8/s/df85fa/r/a.2GK0yqHTEe.KnffmWptAA
+{
+    "id": "500-a.2GK0yqHTEe.KnffmWptAA",
+    "workshop_type": 500,
+    "title": "FdFP en distanciel",
+    "start_date": "2026-12-27T14:00:00+01:00",
+    "end_date": "2026-12-27T17:30:00+01:00",
+    "full_location": "",
+    "location_name": "",
+    "address": "",
+    "city": "",
+    "department": "",
+    "zip_code": "",
+    "country_code": "",
+    "latitude": "",
+    "longitude": "",
+    "language_code": "es",
+    "online": true,
+    "training": false,
+    "sold_out": false,
+    "kids": false,
+    "source_link": "https://1erdegre.glide.page/dl/3b1bc8/s/df85fa/r/a.2GK0yqHTEe.KnffmWptAA",
+    "tickets_link": "https://1erdegre.glide.page/dl/3b1bc8/s/df85fa/r/a.2GK0yqHTEe.KnffmWptAA",
+    "description": "7/9\n",
+    "scrape_date": "2026-12-01T15:11:50.713565+01:00"
+}
+2026-12-01 14:11:50,714 - INFO - 
+-> Processing https://1erdegre.glide.page/dl/3b1bc8/s/df85fa/r/33Qkvj4ES5ObcxsMt9kyzA ...
+2026-12-01 14:11:59,311 - INFO - Successfully scraped https://1erdegre.glide.page/dl/3b1bc8/s/df85fa/r/33Qkvj4ES5ObcxsMt9kyzA
+{
+    "id": "500-33Qkvj4ES5ObcxsMt9kyzA",
+    "workshop_type": 500,
+    "title": "Online Planetary Boundaries Fresco workshop | English | with Elise & Joy",
+    "start_date": "2026-12-30T13:30:00+01:00",
+    "end_date": "2026-12-30T17:00:00+01:00",
+    "full_location": "",
+    "location_name": "",
+    "address": "",
+    "city": "",
+    "department": "",
+    "zip_code": "",
+    "country_code": "",
+    "latitude": "",
+    "longitude": "",
+    "language_code": "en",
+    "online": true,
+    "training": false,
+    "sold_out": false,
+    "kids": false,
+    "source_link": "https://1erdegre.glide.page/dl/3b1bc8/s/df85fa/r/33Qkvj4ES5ObcxsMt9kyzA",
+    "tickets_link": "https://1erdegre.glide.page/dl/3b1bc8/s/df85fa/r/33Qkvj4ES5ObcxsMt9kyzA",
+    "description": "Do you know the boundaries of the planet we call home?\nToday, seven of the nine planetary boundaries have been crossed, putting increasing pressure on Earth\u2019s life-support systems. To secure a safe and just future for all, we must understand how human activities interact with the Earth system --and act decisively to reduce pressures on our planet and its ecosystems.\nThe Planetary Boundaries Fresco is a 3.5-hour collaborative, science-based workshop that brings the planetary boundaries framework to life through guided discussions and an interactive card game. Together, you'll explore the processes that regulate Earth\u2019s stability, uncover how human pressures drive changes across the planet, and identify leverage points for action.\nThe workshop will take place on Wednesday, December 30, from 13h30 - 17h00 CET (Amsterdam Time)\n",
+    "scrape_date": "2026-12-01T15:11:59.310892+01:00"
+}
+2026-12-01 14:11:59,312 - INFO - 
+-> Processing https://1erdegre.glide.page/dl/3b1bc8/s/df85fa/r/p8qeRgBEQISgH8CAYtn-5Q ...
+2026-12-01 14:12:08,358 - INFO - Successfully scraped https://1erdegre.glide.page/dl/3b1bc8/s/df85fa/r/p8qeRgBEQISgH8CAYtn-5Q
+{
+    "id": "500-p8qeRgBEQISgH8CAYtn-5Q",
+    "workshop_type": 500,
+    "title": "Online Planetary Boundaries Fresco | English| with Monika",
+    "start_date": "2027-01-15T09:00:00+01:00",
+    "end_date": "2027-01-15T12:30:00+01:00",
+    "full_location": "",
+    "location_name": "",
+    "address": "",
+    "city": "",
+    "department": "",
+    "zip_code": "",
+    "country_code": "",
+    "latitude": "",
+    "longitude": "",
+    "language_code": "en",
+    "online": true,
+    "training": false,
+    "sold_out": false,
+    "kids": false,
+    "source_link": "https://1erdegre.glide.page/dl/3b1bc8/s/df85fa/r/p8qeRgBEQISgH8CAYtn-5Q",
+    "tickets_link": "https://1erdegre.glide.page/dl/3b1bc8/s/df85fa/r/p8qeRgBEQISgH8CAYtn-5Q",
+    "description": "Do you know the boundaries of the planet we call home?\nToday, seven of the nine planetary boundaries have been crossed, putting increasing pressure on Earth\u2019s life-support systems. To secure a safe and just future for all, we must understand how human activities interact with the Earth system --and act decisively to reduce pressures on our planet and its ecosystems.\nThe Planetary Boundaries Fresco is a 3.5-hour collaborative, science-based workshop that brings the planetary boundaries framework to life through guided discussions and an interactive card game. Together, you'll explore the processes that regulate Earth\u2019s stability, uncover how human pressures drive changes across the planet, and identify leverage points for action.\nThe workshop will take place January 15th from 09h - 12h CET (Amsterdam Time)\n",
+    "scrape_date": "2026-12-01T15:12:08.358237+01:00"
+}
+2026-12-01 14:12:08,359 - INFO - 
+-> Processing https://1erdegre.glide.page/dl/3b1bc8/s/df85fa/r/FcvJq5koQiGVMfAwj1Gpkg ...
+2026-12-01 14:12:17,090 - INFO - Successfully scraped https://1erdegre.glide.page/dl/3b1bc8/s/df85fa/r/FcvJq5koQiGVMfAwj1Gpkg
+{
+    "id": "500-FcvJq5koQiGVMfAwj1Gpkg",
+    "workshop_type": 500,
+    "title": "Online Planetary Boundaries Fresco workshop | English | with Elise & Joy",
+    "start_date": "2027-01-16T18:00:00+01:00",
+    "end_date": "2027-01-16T21:30:00+01:00",
+    "full_location": "",
+    "location_name": "",
+    "address": "",
+    "city": "",
+    "department": "",
+    "zip_code": "",
+    "country_code": "",
+    "latitude": "",
+    "longitude": "",
+    "language_code": "en",
+    "online": true,
+    "training": false,
+    "sold_out": false,
+    "kids": false,
+    "source_link": "https://1erdegre.glide.page/dl/3b1bc8/s/df85fa/r/FcvJq5koQiGVMfAwj1Gpkg",
+    "tickets_link": "https://1erdegre.glide.page/dl/3b1bc8/s/df85fa/r/FcvJq5koQiGVMfAwj1Gpkg",
+    "description": "Do you know the boundaries of the planet we call home?\nToday, seven of the nine planetary boundaries have been crossed, putting increasing pressure on Earth\u2019s life-support systems. To secure a safe and just future for all, we must understand how human activities interact with the Earth system --and act decisively to reduce pressures on our planet and its ecosystems.\nThe Planetary Boundaries Fresco is a 3.5-hour collaborative, science-based workshop that brings the planetary boundaries framework to life through guided discussions and an interactive card game. Together, you'll explore the processes that regulate Earth\u2019s stability, uncover how human pressures drive changes across the planet, and identify leverage points for action.\nThe workshop will take place on Saturday, January 16, from 18h00 - 21h30 CET (Amsterdam Time)\n",
+    "scrape_date": "2026-12-01T15:12:17.090051+01:00"
+}
+2026-12-01 14:12:17,091 - INFO - 
+-> Processing https://1erdegre.glide.page/dl/3b1bc8/s/df85fa/r/cOL.zbjpT6KHP-XcX59G9A ...
+2026-12-01 14:12:24,126 - WARNING - Unexpected language code: pl.
+2026-12-01 14:12:24,126 - INFO - Successfully scraped https://1erdegre.glide.page/dl/3b1bc8/s/df85fa/r/cOL.zbjpT6KHP-XcX59G9A
+{
+    "id": "500-cOL.zbjpT6KHP-XcX59G9A",
+    "workshop_type": 500,
+    "title": "Warsztat online Mozaiki Granic Planetarnych | Polski | z Monik\u0105",
+    "start_date": "2027-01-22T09:00:00+01:00",
+    "end_date": "2027-01-22T12:30:00+01:00",
+    "full_location": "",
+    "location_name": "",
+    "address": "",
+    "city": "",
+    "department": "",
+    "zip_code": "",
+    "country_code": "",
+    "latitude": "",
+    "longitude": "",
+    "language_code": "fr",
+    "online": true,
+    "training": false,
+    "sold_out": false,
+    "kids": false,
+    "source_link": "https://1erdegre.glide.page/dl/3b1bc8/s/df85fa/r/cOL.zbjpT6KHP-XcX59G9A",
+    "tickets_link": "https://1erdegre.glide.page/dl/3b1bc8/s/df85fa/r/cOL.zbjpT6KHP-XcX59G9A",
+    "description": "Czy znasz ekologiczne granice planety, kt\u00f3r\u0105 nazywamy domem?\nObecnie siedem z dziewi\u0119ciu granic planetarnych zosta\u0142o przekroczonych, wywieraj\u0105c coraz wi\u0119ksz\u0105 presj\u0119 na systemy podtrzymuj\u0105ce \u017cycie na Ziemi. Aby zapewni\u0107 bezpieczn\u0105 i sprawiedliw\u0105 przysz\u0142o\u015b\u0107 wszystkim, musimy zrozumie\u0107, jak dzia\u0142alno\u015b\u0107 cz\u0142owieka oddzia\u0142uje na system Ziemi \u2014 i zdecydowanie dzia\u0142a\u0107 na rzecz ograniczenia presji wywieranej na nasz\u0105 planet\u0119 i jej ekosystemy.\nMozaika Granic Planetarnych to 3,5-godzinny, oparty na wiedzy naukowej warsztat wsp\u00f3\u0142pracy, kt\u00f3ry przybli\u017ca koncepcj\u0119 ekologicznych granic planetarnych poprzez moderowane dyskusje i interaktywn\u0105 gr\u0119 kart. Wsp\u00f3lnie przyjrzymy si\u0119 procesom reguluj\u0105cym stabilno\u015b\u0107 Ziemi, odkryjemy, w jaki spos\u00f3b presja wywierana przez cz\u0142owieka nap\u0119dza zmiany na naszej planecie, oraz zidentyfikujemy kluczowe obszary i mo\u017cliwo\u015bci dzia\u0142ania.\nWarsztaty odbywaj\u0105 si\u0119 co miesi\u0105c, w godzinach 09:00\u201312:00 CET \n",
+    "scrape_date": "2026-12-01T15:12:24.126668+01:00"
+}
+2026-12-01 14:12:24,214 - INFO - Browser closed successfully
+2026-12-01 14:12:24,339 - INFO - Saved 903 geocode cache entries to .geocode_cache.json
+2026-12-01 14:12:25,239 - INFO - Scraping data from www.billetweb.fr
+2026-12-01 14:12:25,718 - INFO - Playwright stealth browser initialized successfully
+2026-12-01 14:12:25,906 - INFO - ==================
+Processing page {'name': 'Digital Collage', 'url': 'https://www.billetweb.fr/multi_event.php?multi=11442', 'type': 'scraper', 'iframe': 'eventu84999', 'id': 3}
+2026-12-01 14:12:36,426 - INFO - Rejecting record: iframe not found
+2026-12-01 14:12:36,427 - INFO - ==================
+Processing page {'name': 'Digital Collage', 'url': 'https://www.billetweb.fr/pro/atelier-fresque-du-numerique', 'type': 'scraper', 'iframe': 'event41180', 'id': 3}
+2026-12-01 14:12:37,052 - INFO - Found 5 events
+2026-12-01 14:12:37,052 - INFO - ------------------
+Processing event https://www.billetweb.fr/paris-75-atelier-fresque-du-numerique?multi=41180&margin=no_margin&ref=41180&color=3DA9FC&parent=atelier-fresque-du-numerique
+2026-12-01 14:12:45,900 - INFO - 
+-> Processing session 1/4 https://www.billetweb.fr/shop.php?event=888190&margin=no_margin&color=006056&ref=paris-75-atelier-fresque-du-numerique&cross_shop=41180&step=1&session=12889043 ...
+2026-12-01 14:12:46,195 - INFO - Successfully scraped:
+{
+    "id": "3-paris-75-atelier-fresque-du-numerique?multi=41180-12889043",
+    "workshop_type": 3,
+    "title": "PARIS 04, Atelier avec Alain Michaud",
+    "start_date": "2026-12-03T18:00:00+01:00",
+    "end_date": "2026-12-03T21:00:00+01:00",
+    "full_location": "L'Academie du Climat, 2 place Baudoyer 75004 PARIS",
+    "location_name": "Acad\u00e9mie du Climat",
+    "address": "2 Place Baudoyer",
+    "city": "Paris",
+    "department": "75",
+    "zip_code": "75004",
+    "country_code": "fr",
+    "latitude": "48.8561484",
+    "longitude": "2.3557819",
+    "language_code": "fr",
+    "online": false,
+    "training": false,
+    "sold_out": false,
+    "kids": false,
+    "source_link": "https://www.billetweb.fr/paris-75-atelier-fresque-du-numerique?multi=41180&margin=no_margin&ref=41180&color=3DA9FC&parent=atelier-fresque-du-numerique",
+    "tickets_link": "https://www.billetweb.fr/shop.php?event=888190&margin=no_margin&color=006056&ref=paris-75-atelier-fresque-du-numerique&cross_shop=41180&step=1&session=12889043",
+    "description": "La Fresque du Num\u00e9rique est un atelier ludique et collaboratif dont le but est de sensibiliser et former les participant\u00b7es aux enjeux environnementaux du num\u00e9rique. L'atelier vise aussi \u00e0 expliquer les grandes lignes des actions pour un num\u00e9rique plus durable, puis \u00e0 ouvrir des discussions entre les participant\u00b7es sur le sujet.\n\u00a0\nCet atelier est destin\u00e9 aux particuliers \u00e0 partir de 15 ans. Si vous \u00eates pro, RDV sur notre page d\u00e9di\u00e9e aux entreprises.\n\u00a0\nLes infos d\u00e9taill\u00e9es seront envoy\u00e9es par email aux participant\u00b7es inscrit\u00b7es quelques jours avant l'atelier. Par respect des autres et du timing, les participant\u00b7es ne seront pas accept\u00e9\u00b7es s'iels ont plus de 10 minutes de retard.\nUne fois inscrit\u00b7e, vos nom, pr\u00e9nom et email seront transmis \u00e0 l'animateur\u00b7ice en charge de cette session, afin de vous envoyer un email de briefing avant la session et un autre email apr\u00e8s.",
+    "scrape_date": "2026-12-01T15:12:46.183089+01:00"
+}
+2026-12-01 14:12:46,196 - INFO - 
+-> Processing session 2/4 https://www.billetweb.fr/shop.php?event=888190&margin=no_margin&color=006056&ref=paris-75-atelier-fresque-du-numerique&cross_shop=41180&step=1&session=12850756 ...
+2026-12-01 14:12:46,202 - INFO - Successfully scraped:
+{
+    "id": "3-paris-75-atelier-fresque-du-numerique?multi=41180-12850756",
+    "workshop_type": 3,
+    "title": "PARIS 03, Atelier avec Arnaud Lafert\u00e9",
+    "start_date": "2026-12-06T15:00:00+01:00",
+    "end_date": "2026-12-06T18:00:00+01:00",
+    "full_location": "La Ga\u00eet\u00e9 Lyrique, Rue Papin, Paris, France",
+    "location_name": "La Ga\u00eet\u00e9 lyrique",
+    "address": "3 bis Rue Papin",
+    "city": "Paris",
+    "department": "75",
+    "zip_code": "75012",
+    "country_code": "fr",
+    "latitude": "48.8665807",
+    "longitude": "2.3533873",
+    "language_code": "fr",
+    "online": false,
+    "training": false,
+    "sold_out": false,
+    "kids": false,
+    "source_link": "https://www.billetweb.fr/paris-75-atelier-fresque-du-numerique?multi=41180&margin=no_margin&ref=41180&color=3DA9FC&parent=atelier-fresque-du-numerique",
+    "tickets_link": "https://www.billetweb.fr/shop.php?event=888190&margin=no_margin&color=006056&ref=paris-75-atelier-fresque-du-numerique&cross_shop=41180&step=1&session=12850756",
+    "description": "La Fresque du Num\u00e9rique est un atelier ludique et collaboratif dont le but est de sensibiliser et former les participant\u00b7es aux enjeux environnementaux du num\u00e9rique. L'atelier vise aussi \u00e0 expliquer les grandes lignes des actions pour un num\u00e9rique plus durable, puis \u00e0 ouvrir des discussions entre les participant\u00b7es sur le sujet.\n\u00a0\nCet atelier est destin\u00e9 aux particuliers \u00e0 partir de 15 ans. Si vous \u00eates pro, RDV sur notre page d\u00e9di\u00e9e aux entreprises.\n\u00a0\nLes infos d\u00e9taill\u00e9es seront envoy\u00e9es par email aux participant\u00b7es inscrit\u00b7es quelques jours avant l'atelier. Par respect des autres et du timing, les participant\u00b7es ne seront pas accept\u00e9\u00b7es s'iels ont plus de 10 minutes de retard.\nUne fois inscrit\u00b7e, vos nom, pr\u00e9nom et email seront transmis \u00e0 l'animateur\u00b7ice en charge de cette session, afin de vous envoyer un email de briefing avant la session et un autre email apr\u00e8s.",
+    "scrape_date": "2026-12-01T15:12:46.201824+01:00"
+}
+2026-12-01 14:12:46,202 - INFO - 
+-> Processing session 3/4 https://www.billetweb.fr/shop.php?event=888190&margin=no_margin&color=006056&ref=paris-75-atelier-fresque-du-numerique&cross_shop=41180&step=1&session=12928294 ...
+2026-12-01 14:12:46,207 - INFO - Successfully scraped:
+{
+    "id": "3-paris-75-atelier-fresque-du-numerique?multi=41180-12928294",
+    "workshop_type": 3,
+    "title": "PARIS 20, Atelier avec Aur\u00e9lien Deragne",
+    "start_date": "2026-12-15T17:30:00+01:00",
+    "end_date": "2026-12-15T20:30:00+01:00",
+    "full_location": "La Ruche, 24 Rue de l'Est, 75020 Paris, France",
+    "location_name": "La Ruche",
+    "address": "24 Rue de l'Est",
+    "city": "Paris",
+    "department": "75",
+    "zip_code": "75020",
+    "country_code": "fr",
+    "latitude": "48.8711519",
+    "longitude": "2.3934187",
+    "language_code": "fr",
+    "online": false,
+    "training": false,
+    "sold_out": false,
+    "kids": false,
+    "source_link": "https://www.billetweb.fr/paris-75-atelier-fresque-du-numerique?multi=41180&margin=no_margin&ref=41180&color=3DA9FC&parent=atelier-fresque-du-numerique",
+    "tickets_link": "https://www.billetweb.fr/shop.php?event=888190&margin=no_margin&color=006056&ref=paris-75-atelier-fresque-du-numerique&cross_shop=41180&step=1&session=12928294",
+    "description": "La Fresque du Num\u00e9rique est un atelier ludique et collaboratif dont le but est de sensibiliser et former les participant\u00b7es aux enjeux environnementaux du num\u00e9rique. L'atelier vise aussi \u00e0 expliquer les grandes lignes des actions pour un num\u00e9rique plus durable, puis \u00e0 ouvrir des discussions entre les participant\u00b7es sur le sujet.\n\u00a0\nCet atelier est destin\u00e9 aux particuliers \u00e0 partir de 15 ans. Si vous \u00eates pro, RDV sur notre page d\u00e9di\u00e9e aux entreprises.\n\u00a0\nLes infos d\u00e9taill\u00e9es seront envoy\u00e9es par email aux participant\u00b7es inscrit\u00b7es quelques jours avant l'atelier. Par respect des autres et du timing, les participant\u00b7es ne seront pas accept\u00e9\u00b7es s'iels ont plus de 10 minutes de retard.\nUne fois inscrit\u00b7e, vos nom, pr\u00e9nom et email seront transmis \u00e0 l'animateur\u00b7ice en charge de cette session, afin de vous envoyer un email de briefing avant la session et un autre email apr\u00e8s.",
+    "scrape_date": "2026-12-01T15:12:46.207087+01:00"
+}
+2026-12-01 14:12:46,208 - INFO - 
+-> Processing session 4/4 https://www.billetweb.fr/shop.php?event=888190&margin=no_margin&color=006056&ref=paris-75-atelier-fresque-du-numerique&cross_shop=41180&step=1&session=12850763 ...
+2026-12-01 14:12:46,214 - INFO - Successfully scraped:
+{
+    "id": "3-paris-75-atelier-fresque-du-numerique?multi=41180-12850763",
+    "workshop_type": 3,
+    "title": "PARIS 03, Atelier avec Arnaud Lafert\u00e9",
+    "start_date": "2027-01-10T15:00:00+01:00",
+    "end_date": "2027-01-10T18:00:00+01:00",
+    "full_location": "La Ga\u00eet\u00e9 Lyrique, Rue Papin, Paris, France",
+    "location_name": "La Ga\u00eet\u00e9 lyrique",
+    "address": "3 bis Rue Papin",
+    "city": "Paris",
+    "department": "75",
+    "zip_code": "75012",
+    "country_code": "fr",
+    "latitude": "48.8665807",
+    "longitude": "2.3533873",
+    "language_code": "fr",
+    "online": false,
+    "training": false,
+    "sold_out": false,
+    "kids": false,
+    "source_link": "https://www.billetweb.fr/paris-75-atelier-fresque-du-numerique?multi=41180&margin=no_margin&ref=41180&color=3DA9FC&parent=atelier-fresque-du-numerique",
+    "tickets_link": "https://www.billetweb.fr/shop.php?event=888190&margin=no_margin&color=006056&ref=paris-75-atelier-fresque-du-numerique&cross_shop=41180&step=1&session=12850763",
+    "description": "La Fresque du Num\u00e9rique est un atelier ludique et collaboratif dont le but est de sensibiliser et former les participant\u00b7es aux enjeux environnementaux du num\u00e9rique. L'atelier vise aussi \u00e0 expliquer les grandes lignes des actions pour un num\u00e9rique plus durable, puis \u00e0 ouvrir des discussions entre les participant\u00b7es sur le sujet.\n\u00a0\nCet atelier est destin\u00e9 aux particuliers \u00e0 partir de 15 ans. Si vous \u00eates pro, RDV sur notre page d\u00e9di\u00e9e aux entreprises.\n\u00a0\nLes infos d\u00e9taill\u00e9es seront envoy\u00e9es par email aux participant\u00b7es inscrit\u00b7es quelques jours avant l'atelier. Par respect des autres et du timing, les participant\u00b7es ne seront pas accept\u00e9\u00b7es s'iels ont plus de 10 minutes de retard.\nUne fois inscrit\u00b7e, vos nom, pr\u00e9nom et email seront transmis \u00e0 l'animateur\u00b7ice en charge de cette session, afin de vous envoyer un email de briefing avant la session et un autre email apr\u00e8s.",
+    "scrape_date": "2026-12-01T15:12:46.214326+01:00"
+}
+2026-12-01 14:12:46,215 - INFO - ------------------
+Processing event https://www.billetweb.fr/nord-59-atelier-fresque-du-numerique?multi=41180&margin=no_margin&ref=41180&color=3DA9FC&parent=atelier-fresque-du-numerique
+2026-12-01 14:12:51,242 - INFO - 
+-> Processing session 1/1 https://www.billetweb.fr/shop.php?event=904873&margin=no_margin&color=006056&ref=nord-59-atelier-fresque-du-numerique&cross_shop=41180&step=1&session=12679869 ...
+2026-12-01 14:12:51,242 - ERROR - get_address: Address not found (input: So Watt ! Tiers-lieu, 35-37 Avenue du Maréchal de Lattre de Tassigny, Saint-André-l).
+2026-12-01 14:12:51,243 - INFO - Rejecting record: Address not found (input: So Watt ! Tiers-lieu, 35-37 Avenue du Maréchal de Lattre de Tassigny, Saint-André-l)..
+2026-12-01 14:12:51,243 - INFO - ------------------
+Processing event https://www.billetweb.fr/haute-garonne-31-atelier-fresque-du-numerique?multi=41180&margin=no_margin&ref=41180&color=3DA9FC&parent=atelier-fresque-du-numerique
+2026-12-01 14:12:56,594 - INFO - 
+-> Processing session 1/1 https://www.billetweb.fr/shop.php?event=904813&margin=no_margin&color=006056&ref=haute-garonne-31-atelier-fresque-du-numerique&cross_shop=41180&step=1&session=11954530 ...
+2026-12-01 14:12:56,601 - INFO - Successfully scraped:
+{
+    "id": "3-haute-garonne-31-atelier-fresque-du-numerique?multi=41180-11954530",
+    "workshop_type": 3,
+    "title": "TOULOUSE Atelier",
+    "start_date": "2026-12-12T10:30:00+01:00",
+    "end_date": "2026-12-12T13:30:00+01:00",
+    "full_location": "L'Archipel - Tiers Lieu Educatif, Rue de l'Ari\u00e8ge, Tournefeuille, France",
+    "location_name": "Rue de l'Ari\u00e8ge",
+    "address": "Rue de l'Ari\u00e8ge",
+    "city": "Tournefeuille",
+    "department": "31",
+    "zip_code": "31170",
+    "country_code": "fr",
+    "latitude": "43.5888786",
+    "longitude": "1.3379438",
+    "language_code": "fr",
+    "online": false,
+    "training": false,
+    "sold_out": false,
+    "kids": false,
+    "source_link": "https://www.billetweb.fr/haute-garonne-31-atelier-fresque-du-numerique?multi=41180&margin=no_margin&ref=41180&color=3DA9FC&parent=atelier-fresque-du-numerique",
+    "tickets_link": "https://www.billetweb.fr/shop.php?event=904813&margin=no_margin&color=006056&ref=haute-garonne-31-atelier-fresque-du-numerique&cross_shop=41180&step=1&session=11954530",
+    "description": "La Fresque du Num\u00e9rique est un atelier ludique et collaboratif dont le but est de sensibiliser et former les participant\u00b7es aux enjeux environnementaux du num\u00e9rique. L'atelier vise aussi \u00e0 expliquer les grandes lignes des actions pour un num\u00e9rique plus durable, puis \u00e0 ouvrir des discussions entre les participant\u00b7es sur le sujet.\n\u00a0\nCet atelier est destin\u00e9 aux particuliers \u00e0 partir du 15 ans. Si vous \u00eates pro, RDV sur notre page d\u00e9di\u00e9e aux entreprises.\n\u00a0\n\u00a0\nLes infos d\u00e9taill\u00e9es seront envoy\u00e9es par email aux participant\u00b7es inscrit\u00b7es quelques jours avant l'atelier. Par respect des autres et du timing, les participant\u00b7es ne seront pas accept\u00e9\u00b7es s'iels ont plus de 10 minutes de retard.\nUne fois inscrit\u00b7e, vos nom, pr\u00e9nom et email seront transmis \u00e0 l'animateur\u00b7ice en charge de cette session, afin de vous envoyer un email de briefing avant la session et un autre email apr\u00e8s.",
+    "scrape_date": "2026-12-01T15:12:56.601488+01:00"
+}
+2026-12-01 14:12:56,602 - INFO - ------------------
+Processing event https://www.billetweb.fr/loire-atlantique-44-atelier-fresque-du-numerique?multi=41180&margin=no_margin&ref=41180&color=3DA9FC&parent=atelier-fresque-du-numerique
+2026-12-01 14:13:02,062 - INFO - 
+-> Processing session 1/1 https://www.billetweb.fr/shop.php?event=904831&margin=no_margin&color=006056&ref=loire-atlantique-44-atelier-fresque-du-numerique&cross_shop=41180&step=1&session=12772364 ...
+2026-12-01 14:13:02,070 - INFO - Successfully scraped:
+{
+    "id": "3-loire-atlantique-44-atelier-fresque-du-numerique?multi=41180-12772364",
+    "workshop_type": 3,
+    "title": "Nantes - Atelier la Fresque du Num\u00e9rique avec Pascal Hubert",
+    "start_date": "2026-12-16T18:30:00+01:00",
+    "end_date": "2026-12-16T21:30:00+01:00",
+    "full_location": "La Galerie du Z\u00e9ro D\u00e9chet, Rue F\u00e9nelon, Nantes, France",
+    "location_name": "Rue F\u00e9nelon",
+    "address": "Rue F\u00e9nelon",
+    "city": "Nantes",
+    "department": "44",
+    "zip_code": "44036",
+    "country_code": "fr",
+    "latitude": "47.2171079",
+    "longitude": "-1.5541712",
+    "language_code": "fr",
+    "online": false,
+    "training": false,
+    "sold_out": false,
+    "kids": false,
+    "source_link": "https://www.billetweb.fr/loire-atlantique-44-atelier-fresque-du-numerique?multi=41180&margin=no_margin&ref=41180&color=3DA9FC&parent=atelier-fresque-du-numerique",
+    "tickets_link": "https://www.billetweb.fr/shop.php?event=904831&margin=no_margin&color=006056&ref=loire-atlantique-44-atelier-fresque-du-numerique&cross_shop=41180&step=1&session=12772364",
+    "description": "La Fresque du Num\u00e9rique est un atelier ludique et collaboratif dont le but est de sensibiliser et former les participant\u00b7es aux enjeux environnementaux du num\u00e9rique. L'atelier vise aussi \u00e0 expliquer les grandes lignes des actions pour un num\u00e9rique plus durable, puis \u00e0 ouvrir des discussions entre les participant\u00b7es sur le sujet.\n\u00a0\nCet atelier est destin\u00e9 aux particuliers \u00e0 partir de 15 ans. Si vous \u00eates pro, RDV sur notre page d\u00e9di\u00e9e aux entreprises.\n\u00a0\nLes infos d\u00e9taill\u00e9es seront envoy\u00e9es par email aux participant\u00b7es inscrit\u00b7es quelques jours avant l'atelier. Par respect des autres et du timing, les participant\u00b7es ne seront pas accept\u00e9\u00b7es s'iels ont plus de 10 minutes de retard.\nUne fois inscrit\u00b7e, vos nom, pr\u00e9nom et email seront transmis \u00e0 l'animateur\u00b7ice en charge de cette session, afin de vous envoyer un email de briefing avant la session et un autre email apr\u00e8s.",
+    "scrape_date": "2026-12-01T15:13:02.068841+01:00"
+}
+2026-12-01 14:13:02,071 - INFO - ------------------
+Processing event https://www.billetweb.fr/oise-60-atelier-fresque-du-numerique?multi=41180&margin=no_margin&ref=41180&color=3DA9FC&parent=atelier-fresque-du-numerique
+2026-12-01 14:13:08,639 - INFO - 
+-> Processing session 1/2 https://www.billetweb.fr/shop.php?event=1320126&margin=no_margin&color=5190f5&ref=oise-60-atelier-fresque-du-numerique&cross_shop=41180&step=1&session=12831320 ...
+2026-12-01 14:13:08,645 - INFO - Successfully scraped:
+{
+    "id": "3-oise-60-atelier-fresque-du-numerique?multi=41180-12831320",
+    "workshop_type": 3,
+    "title": "OISE 60 - ATELIER FRESQUE DU NUM\u00c9RIQUE",
+    "start_date": "2027-01-14T18:00:00+01:00",
+    "end_date": "2027-01-14T21:00:00+01:00",
+    "full_location": "Compi\u00e8gne en Transition, Rue Hippolyte Bottier, Compi\u00e8gne, France",
+    "location_name": "Rue Hippolyte Bottier",
+    "address": "Rue Hippolyte Bottier",
+    "city": "Compi\u00e8gne",
+    "department": "60",
+    "zip_code": "60200",
+    "country_code": "fr",
+    "latitude": "49.4196727",
+    "longitude": "2.8281800",
+    "language_code": "fr",
+    "online": false,
+    "training": false,
+    "sold_out": false,
+    "kids": false,
+    "source_link": "https://www.billetweb.fr/oise-60-atelier-fresque-du-numerique?multi=41180&margin=no_margin&ref=41180&color=3DA9FC&parent=atelier-fresque-du-numerique",
+    "tickets_link": "https://www.billetweb.fr/shop.php?event=1320126&margin=no_margin&color=5190f5&ref=oise-60-atelier-fresque-du-numerique&cross_shop=41180&step=1&session=12831320",
+    "description": "La Fresque du Num\u00e9rique est un atelier ludique et collaboratif dont le but est de sensibiliser et former les participant\u00b7es aux enjeux environnementaux du num\u00e9rique. L'atelier vise aussi \u00e0 expliquer les grandes lignes des actions pour un num\u00e9rique plus durable, puis \u00e0 ouvrir des discussions entre les participant\u00b7es sur le sujet.\n\u00a0\nCet atelier est destin\u00e9 aux particuliers \u00e0 partir de 15 ans. Si vous \u00eates pro, RDV sur notre page d\u00e9di\u00e9e aux entreprises.\n\u00a0\nLes infos d\u00e9taill\u00e9es seront envoy\u00e9es par email aux participant\u00b7es inscrit\u00b7es quelques jours avant l'atelier. Par respect des autres et du timing, les participant\u00b7es ne seront pas accept\u00e9\u00b7es s'iels ont plus de 10 minutes de retard.\nUne fois inscrit\u00b7e, vos nom, pr\u00e9nom et email seront transmis \u00e0 l'animateur\u00b7ice en charge de cette session, afin de vous envoyer un email de briefing avant la session et un autre email apr\u00e8s.",
+    "scrape_date": "2026-12-01T15:13:08.645443+01:00"
+}
+2026-12-01 14:13:08,646 - INFO - 
+-> Processing session 2/2 https://www.billetweb.fr/shop.php?event=1320126&margin=no_margin&color=5190f5&ref=oise-60-atelier-fresque-du-numerique&cross_shop=41180&step=1&session=12831321 ...
+2026-12-01 14:13:08,651 - INFO - Successfully scraped:
+{
+    "id": "3-oise-60-atelier-fresque-du-numerique?multi=41180-12831321",
+    "workshop_type": 3,
+    "title": "OISE 60 - ATELIER FRESQUE DU NUM\u00c9RIQUE",
+    "start_date": "2027-05-20T18:00:00+02:00",
+    "end_date": "2027-05-20T21:00:00+02:00",
+    "full_location": "Compi\u00e8gne en Transition, Rue Hippolyte Bottier, Compi\u00e8gne, France",
+    "location_name": "Rue Hippolyte Bottier",
+    "address": "Rue Hippolyte Bottier",
+    "city": "Compi\u00e8gne",
+    "department": "60",
+    "zip_code": "60200",
+    "country_code": "fr",
+    "latitude": "49.4196727",
+    "longitude": "2.8281800",
+    "language_code": "fr",
+    "online": false,
+    "training": false,
+    "sold_out": false,
+    "kids": false,
+    "source_link": "https://www.billetweb.fr/oise-60-atelier-fresque-du-numerique?multi=41180&margin=no_margin&ref=41180&color=3DA9FC&parent=atelier-fresque-du-numerique",
+    "tickets_link": "https://www.billetweb.fr/shop.php?event=1320126&margin=no_margin&color=5190f5&ref=oise-60-atelier-fresque-du-numerique&cross_shop=41180&step=1&session=12831321",
+    "description": "La Fresque du Num\u00e9rique est un atelier ludique et collaboratif dont le but est de sensibiliser et former les participant\u00b7es aux enjeux environnementaux du num\u00e9rique. L'atelier vise aussi \u00e0 expliquer les grandes lignes des actions pour un num\u00e9rique plus durable, puis \u00e0 ouvrir des discussions entre les participant\u00b7es sur le sujet.\n\u00a0\nCet atelier est destin\u00e9 aux particuliers \u00e0 partir de 15 ans. Si vous \u00eates pro, RDV sur notre page d\u00e9di\u00e9e aux entreprises.\n\u00a0\nLes infos d\u00e9taill\u00e9es seront envoy\u00e9es par email aux participant\u00b7es inscrit\u00b7es quelques jours avant l'atelier. Par respect des autres et du timing, les participant\u00b7es ne seront pas accept\u00e9\u00b7es s'iels ont plus de 10 minutes de retard.\nUne fois inscrit\u00b7e, vos nom, pr\u00e9nom et email seront transmis \u00e0 l'animateur\u00b7ice en charge de cette session, afin de vous envoyer un email de briefing avant la session et un autre email apr\u00e8s.",
+    "scrape_date": "2026-12-01T15:13:08.651150+01:00"
+}
+2026-12-01 14:13:08,652 - INFO - ==================
+Processing page {'name': 'Biodiversity Collage', 'url': 'https://www.billetweb.fr/multi_event.php?user=82762', 'type': 'scraper', 'iframe': 'event17309', 'id': 2}
+2026-12-01 14:13:11,882 - INFO - Found 111 events
+2026-12-01 14:13:11,882 - INFO - ------------------
+Processing event https://www.billetweb.fr/fresque-de-la-biodiversite-ain-01?multi=17309&margin=no_margin&ref=17309&color=99ad23&parent=fresquedelabiodiversite
+2026-12-01 14:13:16,860 - INFO - 
+-> Processing session 1/1 https://www.billetweb.fr/shop.php?event=847240&margin=margin_small&color=no&ref=fresque-de-la-biodiversite-ain-01&cross_shop=17309&step=1&session=12531928 ...
+2026-12-01 14:13:16,870 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-01 14:13:16,870 - INFO - Rejecting record: Date has a bad format, unhandled by TuF (input: Tue Dec 31, 2030).
+2026-12-01 14:13:16,870 - INFO - ------------------
+Processing event https://www.billetweb.fr/aisne-02?multi=17309&margin=no_margin&ref=17309&color=99ad23&parent=fresquedelabiodiversite
+2026-12-01 14:13:22,408 - INFO - 
+-> Processing session 1/1 https://www.billetweb.fr/shop.php?event=1284955&margin=margin_small&color=no&ref=aisne-02&cross_shop=17309&step=1&session=12531897 ...
+2026-12-01 14:13:22,408 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-01 14:13:22,409 - INFO - Rejecting record: Date has a bad format, unhandled by TuF (input: Tue Dec 31, 2030).
+2026-12-01 14:13:22,409 - INFO - ------------------
+Processing event https://www.billetweb.fr/allier-03?multi=17309&margin=no_margin&ref=17309&color=99ad23&parent=fresquedelabiodiversite
+2026-12-01 14:13:27,843 - INFO - 
+-> Processing session 1/1 https://www.billetweb.fr/shop.php?event=1412407&margin=margin_small&color=no&ref=allier-03&cross_shop=17309&step=1&session=12531930 ...
+2026-12-01 14:13:27,843 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-01 14:13:27,843 - INFO - Rejecting record: Date has a bad format, unhandled by TuF (input: Tue Dec 31, 2030).
+2026-12-01 14:13:27,843 - INFO - ------------------
+Processing event https://www.billetweb.fr/alpes-de-haute-provence-041?multi=17309&margin=no_margin&ref=17309&color=99ad23&parent=fresquedelabiodiversite
+2026-12-01 14:13:33,255 - INFO - 
+-> Processing session 1/1 https://www.billetweb.fr/shop.php?event=1308734&margin=margin_small&color=no&ref=alpes-de-haute-provence-041&cross_shop=17309&step=1&session=12531931 ...
+2026-12-01 14:13:33,255 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-01 14:13:33,255 - INFO - Rejecting record: Date has a bad format, unhandled by TuF (input: Tue Dec 31, 2030).
+2026-12-01 14:13:33,255 - INFO - ------------------
+Processing event https://www.billetweb.fr/alpes-maritimes-06-domino-des-cosystemes?multi=17309&margin=no_margin&ref=17309&color=99ad23&parent=fresquedelabiodiversite
+2026-12-01 14:13:38,692 - INFO - 
+-> Processing session 1/1 https://www.billetweb.fr/shop.php?event=1469273&margin=margin_small&color=no&ref=alpes-maritimes-06-domino-des-cosystemes&cross_shop=17309&step=1&session=12757400 ...
+2026-12-01 14:13:38,693 - ERROR - get_dates: Thu Dec 31, 2026
+2026-12-01 14:13:38,693 - INFO - Rejecting record: Date has a bad format, unhandled by TuF (input: Thu Dec 31, 2026).
+2026-12-01 14:13:38,693 - INFO - ------------------
+Processing event https://www.billetweb.fr/alpes-maritimes-06?multi=17309&margin=no_margin&ref=17309&color=99ad23&parent=fresquedelabiodiversite
+2026-12-01 14:13:44,159 - INFO - 
+-> Processing session 1/1 https://www.billetweb.fr/shop.php?event=862819&margin=margin_small&color=no&ref=alpes-maritimes-06&cross_shop=17309&step=1&session=12531936 ...
+2026-12-01 14:13:44,159 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-01 14:13:44,159 - INFO - Rejecting record: Date has a bad format, unhandled by TuF (input: Tue Dec 31, 2030).
+2026-12-01 14:13:44,159 - INFO - ------------------
+Processing event https://www.billetweb.fr/ardennes-08?multi=17309&margin=no_margin&ref=17309&color=99ad23&parent=fresquedelabiodiversite
+2026-12-01 14:13:49,638 - INFO - 
+-> Processing session 1/1 https://www.billetweb.fr/shop.php?event=1412410&margin=margin_small&color=no&ref=ardennes-08&cross_shop=17309&step=1&session=12531958 ...
+2026-12-01 14:13:49,638 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-01 14:13:49,639 - INFO - Rejecting record: Date has a bad format, unhandled by TuF (input: Tue Dec 31, 2030).
+2026-12-01 14:13:49,639 - INFO - ------------------
+Processing event https://www.billetweb.fr/ard-che-07?multi=17309&margin=no_margin&ref=17309&color=99ad23&parent=fresquedelabiodiversite
+2026-12-01 14:13:55,113 - INFO - 
+-> Processing session 1/1 https://www.billetweb.fr/shop.php?event=1308738&margin=no_margin&color=635BFF&ref=ard-che-07&cross_shop=17309&step=1&session=12531957 ...
+2026-12-01 14:13:55,114 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-01 14:13:55,114 - INFO - Rejecting record: Date has a bad format, unhandled by TuF (input: Tue Dec 31, 2030).
+2026-12-01 14:13:55,114 - INFO - ------------------
+Processing event https://www.billetweb.fr/ari-ge-09?multi=17309&margin=no_margin&ref=17309&color=99ad23&parent=fresquedelabiodiversite
+2026-12-01 14:14:00,608 - INFO - 
+-> Processing session 1/1 https://www.billetweb.fr/shop.php?event=1308742&margin=margin_small&color=no&ref=ari-ge-09&cross_shop=17309&step=1&session=12531962 ...
+2026-12-01 14:14:00,608 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-01 14:14:00,608 - INFO - Rejecting record: Date has a bad format, unhandled by TuF (input: Tue Dec 31, 2030).
+2026-12-01 14:14:00,608 - INFO - ------------------
+Processing event https://www.billetweb.fr/aube-10?multi=17309&margin=no_margin&ref=17309&color=99ad23&parent=fresquedelabiodiversite
+2026-12-01 14:14:06,086 - INFO - 
+-> Processing session 1/1 https://www.billetweb.fr/shop.php?event=1279558&margin=margin_small&color=no&ref=aube-10&cross_shop=17309&step=1&session=12531985 ...
+2026-12-01 14:14:06,086 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-01 14:14:06,087 - INFO - Rejecting record: Date has a bad format, unhandled by TuF (input: Tue Dec 31, 2030).
+2026-12-01 14:14:06,087 - INFO - ------------------
+Processing event https://www.billetweb.fr/aude-111?multi=17309&margin=no_margin&ref=17309&color=99ad23&parent=fresquedelabiodiversite
+2026-12-01 14:14:11,566 - INFO - 
+-> Processing session 1/1 https://www.billetweb.fr/shop.php?event=1308751&margin=margin_small&color=no&ref=aude-111&cross_shop=17309&step=1&session=12531986 ...
+2026-12-01 14:14:11,566 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-01 14:14:11,566 - INFO - Rejecting record: Date has a bad format, unhandled by TuF (input: Tue Dec 31, 2030).
+2026-12-01 14:14:11,567 - INFO - ------------------
+Processing event https://www.billetweb.fr/aveyron-12?multi=17309&margin=no_margin&ref=17309&color=99ad23&parent=fresquedelabiodiversite
+2026-12-01 14:14:16,997 - INFO - 
+-> Processing session 1/1 https://www.billetweb.fr/shop.php?event=1308755&margin=margin_small&color=no&ref=aveyron-12&cross_shop=17309&step=1&session=12531987 ...
+2026-12-01 14:14:16,998 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-01 14:14:16,998 - INFO - Rejecting record: Date has a bad format, unhandled by TuF (input: Tue Dec 31, 2030).
+2026-12-01 14:14:16,998 - INFO - ------------------
+Processing event https://www.billetweb.fr/bas-rhin-67?multi=17309&margin=no_margin&ref=17309&color=99ad23&parent=fresquedelabiodiversite
+2026-12-01 14:14:22,430 - INFO - 
+-> Processing session 1/1 https://www.billetweb.fr/shop.php?event=858532&margin=margin_small&color=no&ref=bas-rhin-67&cross_shop=17309&step=1&session=12827671 ...
+2026-12-01 14:14:22,430 - ERROR - get_dates: Thu Dec 31, 2026
+2026-12-01 14:14:22,430 - INFO - Rejecting record: Date has a bad format, unhandled by TuF (input: Thu Dec 31, 2026).
+2026-12-01 14:14:22,430 - INFO - ------------------
+Processing event https://www.billetweb.fr/belgique-belgi?multi=17309&margin=no_margin&ref=17309&color=99ad23&parent=fresquedelabiodiversite
+2026-12-01 14:14:28,011 - INFO - 
+-> Processing session 1/1 https://www.billetweb.fr/shop.php?event=985883&margin=margin_small&color=no&ref=belgique-belgi&cross_shop=17309&step=1&session=12814657 ...
+2026-12-01 14:14:28,011 - ERROR - get_dates: Thu Dec 31, 2026
+2026-12-01 14:14:28,012 - INFO - Rejecting record: Date has a bad format, unhandled by TuF (input: Thu Dec 31, 2026).
+2026-12-01 14:14:28,012 - INFO - ------------------
+Processing event https://www.billetweb.fr/bouches-du-rh-ne-13-domino-des-cosystemes?multi=17309&margin=no_margin&ref=17309&color=99ad23&parent=fresquedelabiodiversite
+2026-12-01 14:14:33,468 - INFO - 
+-> Processing session 1/1 https://www.billetweb.fr/shop.php?event=1467297&margin=margin_small&color=no&ref=bouches-du-rh-ne-13-domino-des-cosystemes&cross_shop=17309&step=1&session=12757402 ...
+2026-12-01 14:14:33,469 - ERROR - get_dates: Thu Dec 31, 2026
+2026-12-01 14:14:33,469 - INFO - Rejecting record: Date has a bad format, unhandled by TuF (input: Thu Dec 31, 2026).
+2026-12-01 14:14:33,469 - INFO - ------------------
+Processing event https://www.billetweb.fr/bouches-du-rhone-13?multi=17309&margin=no_margin&ref=17309&color=99ad23&parent=fresquedelabiodiversite
+2026-12-01 14:14:38,866 - INFO - 
+-> Processing session 1/1 https://www.billetweb.fr/shop.php?event=857144&margin=margin_small&color=no&ref=bouches-du-rhone-13&cross_shop=17309&step=1&session=12532010 ...
+2026-12-01 14:14:38,866 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-01 14:14:38,866 - INFO - Rejecting record: Date has a bad format, unhandled by TuF (input: Tue Dec 31, 2030).
+2026-12-01 14:14:38,866 - INFO - ------------------
+Processing event https://www.billetweb.fr/calvados-13?multi=17309&margin=no_margin&ref=17309&color=99ad23&parent=fresquedelabiodiversite
+2026-12-01 14:14:44,321 - INFO - 
+-> Processing session 1/1 https://www.billetweb.fr/shop.php?event=857147&margin=margin_small&color=no&ref=calvados-13&cross_shop=17309&step=1&session=12532104 ...
+2026-12-01 14:14:44,322 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-01 14:14:44,322 - INFO - Rejecting record: Date has a bad format, unhandled by TuF (input: Tue Dec 31, 2030).
+2026-12-01 14:14:44,322 - INFO - ------------------
+Processing event https://www.billetweb.fr/cantal-151?multi=17309&margin=no_margin&ref=17309&color=99ad23&parent=fresquedelabiodiversite
+2026-12-01 14:14:49,823 - INFO - 
+-> Processing session 1/1 https://www.billetweb.fr/shop.php?event=1308758&margin=margin_small&color=no&ref=cantal-151&cross_shop=17309&step=1&session=12532106 ...
+2026-12-01 14:14:49,824 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-01 14:14:49,824 - INFO - Rejecting record: Date has a bad format, unhandled by TuF (input: Tue Dec 31, 2030).
+2026-12-01 14:14:49,824 - INFO - ------------------
+Processing event https://www.billetweb.fr/charente-15?multi=17309&margin=no_margin&ref=17309&color=99ad23&parent=fresquedelabiodiversite
+2026-12-01 14:14:55,255 - INFO - 
+-> Processing session 1/1 https://www.billetweb.fr/shop.php?event=857153&margin=margin_small&color=no&ref=charente-15&cross_shop=17309&step=1&session=12532107 ...
+2026-12-01 14:14:55,256 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-01 14:14:55,256 - INFO - Rejecting record: Date has a bad format, unhandled by TuF (input: Tue Dec 31, 2030).
+2026-12-01 14:14:55,256 - INFO - ------------------
+Processing event https://www.billetweb.fr/charente-maritime-17?multi=17309&margin=no_margin&ref=17309&color=99ad23&parent=fresquedelabiodiversite
+2026-12-01 14:15:00,863 - INFO - 
+-> Processing session 1/1 https://www.billetweb.fr/shop.php?event=857156&margin=margin_small&color=no&ref=charente-maritime-17&cross_shop=17309&step=1&session=12532108 ...
+2026-12-01 14:15:00,865 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-01 14:15:00,865 - INFO - Rejecting record: Date has a bad format, unhandled by TuF (input: Tue Dec 31, 2030).
+2026-12-01 14:15:00,865 - INFO - ------------------
+Processing event https://www.billetweb.fr/cher-181?multi=17309&margin=no_margin&ref=17309&color=99ad23&parent=fresquedelabiodiversite
+2026-12-01 14:15:06,407 - INFO - 
+-> Processing session 1/1 https://www.billetweb.fr/shop.php?event=1308763&margin=margin_small&color=no&ref=cher-181&cross_shop=17309&step=1&session=12532109 ...
+2026-12-01 14:15:06,407 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-01 14:15:06,407 - INFO - Rejecting record: Date has a bad format, unhandled by TuF (input: Tue Dec 31, 2030).
+2026-12-01 14:15:06,408 - INFO - ------------------
+Processing event https://www.billetweb.fr/corr-ze-191?multi=17309&margin=no_margin&ref=17309&color=99ad23&parent=fresquedelabiodiversite
+2026-12-01 14:15:11,858 - INFO - 
+-> Processing session 1/1 https://www.billetweb.fr/shop.php?event=1298387&margin=margin_small&color=no&ref=corr-ze-191&cross_shop=17309&step=1&session=12532110 ...
+2026-12-01 14:15:11,859 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-01 14:15:11,859 - INFO - Rejecting record: Date has a bad format, unhandled by TuF (input: Tue Dec 31, 2030).
+2026-12-01 14:15:11,859 - INFO - ------------------
+Processing event https://www.billetweb.fr/corse-du-sud-2a1?multi=17309&margin=no_margin&ref=17309&color=99ad23&parent=fresquedelabiodiversite
+2026-12-01 14:15:17,365 - INFO - 
+-> Processing session 1/1 https://www.billetweb.fr/shop.php?event=1308765&margin=margin_small&color=no&ref=corse-du-sud-2a1&cross_shop=17309&step=1&session=12532111 ...
+2026-12-01 14:15:17,365 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-01 14:15:17,365 - INFO - Rejecting record: Date has a bad format, unhandled by TuF (input: Tue Dec 31, 2030).
+2026-12-01 14:15:17,365 - INFO - ------------------
+Processing event https://www.billetweb.fr/creuse-231?multi=17309&margin=no_margin&ref=17309&color=99ad23&parent=fresquedelabiodiversite
+2026-12-01 14:15:22,781 - INFO - 
+-> Processing session 1/1 https://www.billetweb.fr/shop.php?event=1308776&margin=margin_small&color=no&ref=creuse-231&cross_shop=17309&step=1&session=12532121 ...
+2026-12-01 14:15:22,782 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-01 14:15:22,782 - INFO - Rejecting record: Date has a bad format, unhandled by TuF (input: Tue Dec 31, 2030).
+2026-12-01 14:15:22,782 - INFO - ------------------
+Processing event https://www.billetweb.fr/c-te-darmor-223?multi=17309&margin=no_margin&ref=17309&color=99ad23&parent=fresquedelabiodiversite
+2026-12-01 14:15:28,256 - INFO - 
+-> Processing session 1/1 https://www.billetweb.fr/shop.php?event=1410632&margin=margin_small&color=no&ref=c-te-darmor-223&cross_shop=17309&step=1&session=12532114 ...
+2026-12-01 14:15:28,256 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-01 14:15:28,256 - INFO - Rejecting record: Date has a bad format, unhandled by TuF (input: Tue Dec 31, 2030).
+2026-12-01 14:15:28,256 - INFO - ------------------
+Processing event https://www.billetweb.fr/c-te-dor-211?multi=17309&margin=no_margin&ref=17309&color=99ad23&parent=fresquedelabiodiversite
+2026-12-01 14:15:33,722 - INFO - 
+-> Processing session 1/1 https://www.billetweb.fr/shop.php?event=1256165&margin=margin_small&color=no&ref=c-te-dor-211&cross_shop=17309&step=1&session=12532113 ...
+2026-12-01 14:15:33,722 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-01 14:15:33,722 - INFO - Rejecting record: Date has a bad format, unhandled by TuF (input: Tue Dec 31, 2030).
+2026-12-01 14:15:33,722 - INFO - ------------------
+Processing event https://www.billetweb.fr/deux-s-vres-79?multi=17309&margin=no_margin&ref=17309&color=99ad23&parent=fresquedelabiodiversite
+2026-12-01 14:15:39,175 - INFO - 
+-> Processing session 1/1 https://www.billetweb.fr/shop.php?event=858794&margin=margin_small&color=no&ref=deux-s-vres-79&cross_shop=17309&step=1&session=12613410 ...
+2026-12-01 14:15:39,176 - ERROR - get_dates: Thu Dec 31, 2026
+2026-12-01 14:15:39,176 - INFO - Rejecting record: Date has a bad format, unhandled by TuF (input: Thu Dec 31, 2026).
+2026-12-01 14:15:39,176 - INFO - ------------------
+Processing event https://www.billetweb.fr/dordogne-241?multi=17309&margin=no_margin&ref=17309&color=99ad23&parent=fresquedelabiodiversite
+2026-12-01 14:15:44,531 - INFO - 
+-> Processing session 1/1 https://www.billetweb.fr/shop.php?event=1308779&margin=margin_small&color=no&ref=dordogne-241&cross_shop=17309&step=1&session=12532122 ...
+2026-12-01 14:15:44,531 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-01 14:15:44,532 - INFO - Rejecting record: Date has a bad format, unhandled by TuF (input: Tue Dec 31, 2030).
+2026-12-01 14:15:44,532 - INFO - ------------------
+Processing event https://www.billetweb.fr/doubs-25?multi=17309&margin=no_margin&ref=17309&color=99ad23&parent=fresquedelabiodiversite
+2026-12-01 14:15:50,402 - INFO - 
+-> Processing session 1/1 https://www.billetweb.fr/shop.php?event=857198&margin=margin_small&color=no&ref=doubs-25&cross_shop=17309&step=1&session=12532124 ...
+2026-12-01 14:15:50,403 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-01 14:15:50,403 - INFO - Rejecting record: Date has a bad format, unhandled by TuF (input: Tue Dec 31, 2030).
+2026-12-01 14:15:50,403 - INFO - ------------------
+Processing event https://www.billetweb.fr/dr-me-26?multi=17309&margin=no_margin&ref=17309&color=99ad23&parent=fresquedelabiodiversite
+2026-12-01 14:15:55,985 - INFO - 
+-> Processing session 1/1 https://www.billetweb.fr/shop.php?event=857204&margin=margin_small&color=no&ref=dr-me-26&cross_shop=17309&step=1&session=12546262 ...
+2026-12-01 14:15:55,986 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-01 14:15:55,986 - INFO - Rejecting record: Date has a bad format, unhandled by TuF (input: Tue Dec 31, 2030).
+2026-12-01 14:15:55,986 - INFO - ------------------
+Processing event https://www.billetweb.fr/en-ligne-domino-des-cosystemes-fr?multi=17309&margin=no_margin&ref=17309&color=99ad23&parent=fresquedelabiodiversite
+2026-12-01 14:16:02,428 - INFO - 
+-> Processing session 1/2 https://www.billetweb.fr/shop.php?event=1456155&margin=no_margin&color=F97910&ref=en-ligne-domino-des-cosystemes-fr&cross_shop=17309&step=1&session=12873705 ...
+2026-12-01 14:16:02,435 - INFO - Successfully scraped:
+{
+    "id": "2-en-ligne-domino-des-cosystemes-fr?multi=17309-12873705",
+    "workshop_type": 2,
+    "title": "EN LIGNE - Domino des \u00c9cosyst\u00e8mes (FR) - Domino des \u00c9cosyst\u00e8mes avec Chantal Puel",
+    "start_date": "2026-12-01T18:00:00+01:00",
+    "end_date": "2026-12-01T19:30:00+01:00",
+    "full_location": "",
+    "location_name": "",
+    "address": "",
+    "city": "",
+    "department": "",
+    "zip_code": "",
+    "country_code": "",
+    "latitude": "",
+    "longitude": "",
+    "language_code": "fr",
+    "online": true,
+    "training": false,
+    "sold_out": false,
+    "kids": false,
+    "source_link": "https://www.billetweb.fr/en-ligne-domino-des-cosystemes-fr?multi=17309&margin=no_margin&ref=17309&color=99ad23&parent=fresquedelabiodiversite",
+    "tickets_link": "https://www.billetweb.fr/shop.php?event=1456155&margin=no_margin&color=F97910&ref=en-ligne-domino-des-cosystemes-fr&cross_shop=17309&step=1&session=12873705",
+    "description": "Le Domino\u00a0est un atelier ludique et coop\u00e9ratif qui a pour but de sensibiliser le plus grand nombre\u00a0aux enjeux de la Biodiversit\u00e9.\nIl s'agit d'un format plus\u00a0court et modulable\u00a0que la Fresque de la Biodiversit\u00e9, puisqu'il se base sur un\u00a0ou deux\u00a0\u00e9cosyst\u00e8mes (entre 45 min et 1h30).\n\u00a0\nAu cours de cet atelier, vous d\u00e9couvrirez le fonctionnement d'un ou plusieurs \u00e9cosyst\u00e8mes, les services que nous rend la biodiversit\u00e9,\u00a0les pressions qui p\u00e8sent sur elle et les menaces li\u00e9es \u00e0 son \u00e9rosion.\n\u00a0\nD\u00e9roul\u00e9 de l\u2019atelier :\nD\u00e9couvrir\u00a0-\u00a0Reconstituer un \u00e9cosyst\u00e8me \u00e0 l\u2019\u00e9quilibre et identifier les services \u00e9cosyst\u00e9miques associ\u00e9s\nComprendre\u00a0-\u00a0Comprendre les pressions qui p\u00e8sent sur cet \u00e9cosyst\u00e8me et le d\u00e9s\u00e9quilibrent, les activit\u00e9s humaines li\u00e9es et les risques\n\u00c9changer et agir\u00a0-\u00a0Quelles solutions peut-on proposer ?\n\u00a0\nL'atelier est \u00e0 montant libre \u00e0 partir de 1 \u20ac : donnez ce qui vous semble \u00eatre juste pour soutenir l'association, reconna\u00eetre la valeur de l'atelier et du temps pass\u00e9, et selon vos moyens\u00a0:\u00a0\nAvec 5 \u20ac, vous couvrez les frais d'organisation des ateliers\nAvec 15 \u20ac, vous couvrez les frais d'organisation des ateliers et permettez \u00e0 l'association de continuer \u00e0 exercer son activit\u00e9\u00a0\nAvec 30 \u20ac, vous couvrez les frais d'organisation des ateliers, permettez \u00e0 l'association de d\u00e9velopper son activit\u00e9 et soutenez la sensibilisation de nouveaux publics\nTarif recommand\u00e9 pour les entreprises : entre 120 \u20ac et 150 \u20ac / personne (dans la limite de 2 salari\u00e9s par entreprise)\n\u00a0\nPour les collectivit\u00e9s territoriales un paiement par facture est possible, contactez : collectivites@fresquedelabiodiversite.org",
+    "scrape_date": "2026-12-01T15:16:02.435519+01:00"
+}
+2026-12-01 14:16:02,436 - INFO - 
+-> Processing session 2/2 https://www.billetweb.fr/shop.php?event=1456155&margin=no_margin&color=F97910&ref=en-ligne-domino-des-cosystemes-fr&cross_shop=17309&step=1&session=12757403 ...
+2026-12-01 14:16:02,436 - ERROR - get_dates: Thu Dec 31, 2026
+2026-12-01 14:16:02,437 - INFO - Rejecting record: Date has a bad format, unhandled by TuF (input: Thu Dec 31, 2026).
+2026-12-01 14:16:02,437 - INFO - ------------------
+Processing event https://www.billetweb.fr/fresque-de-la-biodiversite-en-ligne-2022?multi=17309&margin=no_margin&ref=17309&color=99ad23&parent=fresquedelabiodiversite
+2026-12-01 14:16:11,116 - INFO - 
+-> Processing session 1/4 https://www.billetweb.fr/shop.php?event=513845&margin=margin_small&color=no&ref=fresque-de-la-biodiversite-en-ligne-2022&cross_shop=17309&step=1&session=12891417 ...
+2026-12-01 14:16:11,126 - INFO - Successfully scraped:
+{
+    "id": "2-fresque-de-la-biodiversite-en-ligne-2022?multi=17309-12891417",
+    "workshop_type": 2,
+    "title": "EN LIGNE - Fresque de la Biodiversit\u00e9 (FR)  - avec Elodie Lacquement et Magali Ravoux",
+    "start_date": "2026-12-04T15:00:00+01:00",
+    "end_date": "2026-12-04T18:00:00+01:00",
+    "full_location": "",
+    "location_name": "",
+    "address": "",
+    "city": "",
+    "department": "",
+    "zip_code": "",
+    "country_code": "",
+    "latitude": "",
+    "longitude": "",
+    "language_code": "fr",
+    "online": true,
+    "training": false,
+    "sold_out": true,
+    "kids": false,
+    "source_link": "https://www.billetweb.fr/fresque-de-la-biodiversite-en-ligne-2022?multi=17309&margin=no_margin&ref=17309&color=99ad23&parent=fresquedelabiodiversite",
+    "tickets_link": "https://www.billetweb.fr/shop.php?event=513845&margin=margin_small&color=no&ref=fresque-de-la-biodiversite-en-ligne-2022&cross_shop=17309&step=1&session=12891417",
+    "description": "La Fresque de la Biodiversit\u00e9 est un atelier ludique et coop\u00e9ratif qui a pour but de sensibiliser les participants aux enjeux de la Biodiversit\u00e9.\n\nAu cours de cet atelier, vous d\u00e9couvrirez le fonctionnement des \u00e9cosyst\u00e8mes, le r\u00f4le de la Biodiversit\u00e9 pour l'humanit\u00e9, les interactions avec les activit\u00e9s humaines et les menaces li\u00e9es \u00e0 son \u00e9rosion.\n\nCet atelier aura lieu en ligne, en utilisant un outil de visioconf\u00e9rence (Zoom) et un outil de collaboration visuelle (MURAL). La participation \u00e0 cet atelier n\u00e9cessite donc un ordinateur avec micro.\nLes informations de connexion seront envoy\u00e9es par mail avant l'atelier.\n\u00a0\nLa participation \u00e0 l'atelier est \u00e0 prix libre avec un minimum de 1\u20ac. Les montants r\u00e9colt\u00e9s sont destin\u00e9s \u00e0 financer les outils de la Fresque, des actions de sensibilisation ainsi que le d\u00e9veloppement du r\u00e9seau de la Fresque de la Biodiversit\u00e9.\n\u00a0\nLe prix libre, ce n'est pas la gratuit\u00e9 syst\u00e9matique. C'est une estimation au plus juste entre vos possibilit\u00e9s, votre situation financi\u00e8re personnelle et la valorisation du temps, du travail et des comp\u00e9tences de la personne qui d\u00e9livre l'atelier ou la formation. C'est un principe de confiance et d'\u00e9quit\u00e9 qui nous permet aussi de construire un autre mod\u00e8le de soci\u00e9t\u00e9 plus juste et plus solidaire. Par cons\u00e9quent, merci d'envisager votre participation en toute conscience.\u00a0\n\u00a0\nDur\u00e9e 3h00\n15 min Pr\u00e9sentation du concept + Icebreaker + Prise en main de l'outil Mural\n30 min Ap\u00e9ro pour comprendre le m\u00e9canisme des \u00e9cosyst\u00e8mes\u00a0\n75 min de Fresque de la Biodiversit\u00e9 et ses 5 lots de 40 cartes\n30 min de cr\u00e9ativit\u00e9 pour personnaliser et faire \u00e9merger des \u00e9motions\n30 min de restitution & d\u00e9brief & \u00e9change\n\u00a0\n\u00a0\nPour les collectivit\u00e9s territoriales un paiement par facture est possible, contactez : collectivites@fresquedelabiodiversite.org",
+    "scrape_date": "2026-12-01T15:16:11.126445+01:00"
+}
+2026-12-01 14:16:11,127 - INFO - 
+-> Processing session 2/4 https://www.billetweb.fr/shop.php?event=513845&margin=margin_small&color=no&ref=fresque-de-la-biodiversite-en-ligne-2022&cross_shop=17309&step=1&session=12891418 ...
+2026-12-01 14:16:11,135 - INFO - Successfully scraped:
+{
+    "id": "2-fresque-de-la-biodiversite-en-ligne-2022?multi=17309-12891418",
+    "workshop_type": 2,
+    "title": "EN LIGNE - Fresque de la Biodiversit\u00e9 (FR)  - Fresque de la Biodiversit\u00e9",
+    "start_date": "2026-12-07T18:00:00+01:00",
+    "end_date": "2026-12-07T21:00:00+01:00",
+    "full_location": "",
+    "location_name": "",
+    "address": "",
+    "city": "",
+    "department": "",
+    "zip_code": "",
+    "country_code": "",
+    "latitude": "",
+    "longitude": "",
+    "language_code": "fr",
+    "online": true,
+    "training": false,
+    "sold_out": true,
+    "kids": false,
+    "source_link": "https://www.billetweb.fr/fresque-de-la-biodiversite-en-ligne-2022?multi=17309&margin=no_margin&ref=17309&color=99ad23&parent=fresquedelabiodiversite",
+    "tickets_link": "https://www.billetweb.fr/shop.php?event=513845&margin=margin_small&color=no&ref=fresque-de-la-biodiversite-en-ligne-2022&cross_shop=17309&step=1&session=12891418",
+    "description": "La Fresque de la Biodiversit\u00e9 est un atelier ludique et coop\u00e9ratif qui a pour but de sensibiliser les participants aux enjeux de la Biodiversit\u00e9.\n\nAu cours de cet atelier, vous d\u00e9couvrirez le fonctionnement des \u00e9cosyst\u00e8mes, le r\u00f4le de la Biodiversit\u00e9 pour l'humanit\u00e9, les interactions avec les activit\u00e9s humaines et les menaces li\u00e9es \u00e0 son \u00e9rosion.\n\nCet atelier aura lieu en ligne, en utilisant un outil de visioconf\u00e9rence (Zoom) et un outil de collaboration visuelle (MURAL). La participation \u00e0 cet atelier n\u00e9cessite donc un ordinateur avec micro.\nLes informations de connexion seront envoy\u00e9es par mail avant l'atelier.\n\u00a0\nLa participation \u00e0 l'atelier est \u00e0 prix libre avec un minimum de 1\u20ac. Les montants r\u00e9colt\u00e9s sont destin\u00e9s \u00e0 financer les outils de la Fresque, des actions de sensibilisation ainsi que le d\u00e9veloppement du r\u00e9seau de la Fresque de la Biodiversit\u00e9.\n\u00a0\nLe prix libre, ce n'est pas la gratuit\u00e9 syst\u00e9matique. C'est une estimation au plus juste entre vos possibilit\u00e9s, votre situation financi\u00e8re personnelle et la valorisation du temps, du travail et des comp\u00e9tences de la personne qui d\u00e9livre l'atelier ou la formation. C'est un principe de confiance et d'\u00e9quit\u00e9 qui nous permet aussi de construire un autre mod\u00e8le de soci\u00e9t\u00e9 plus juste et plus solidaire. Par cons\u00e9quent, merci d'envisager votre participation en toute conscience.\u00a0\n\u00a0\nDur\u00e9e 3h00\n15 min Pr\u00e9sentation du concept + Icebreaker + Prise en main de l'outil Mural\n30 min Ap\u00e9ro pour comprendre le m\u00e9canisme des \u00e9cosyst\u00e8mes\u00a0\n75 min de Fresque de la Biodiversit\u00e9 et ses 5 lots de 40 cartes\n30 min de cr\u00e9ativit\u00e9 pour personnaliser et faire \u00e9merger des \u00e9motions\n30 min de restitution & d\u00e9brief & \u00e9change\n\u00a0\n\u00a0\nPour les collectivit\u00e9s territoriales un paiement par facture est possible, contactez : collectivites@fresquedelabiodiversite.org",
+    "scrape_date": "2026-12-01T15:16:11.135143+01:00"
+}
+2026-12-01 14:16:11,136 - INFO - 
+-> Processing session 3/4 https://www.billetweb.fr/shop.php?event=513845&margin=margin_small&color=no&ref=fresque-de-la-biodiversite-en-ligne-2022&cross_shop=17309&step=1&session=12891431 ...
+2026-12-01 14:16:11,142 - INFO - Successfully scraped:
+{
+    "id": "2-fresque-de-la-biodiversite-en-ligne-2022?multi=17309-12891431",
+    "workshop_type": 2,
+    "title": "EN LIGNE - Fresque de la Biodiversit\u00e9 (FR)  - avec Arthur Carab\u00e9dian",
+    "start_date": "2026-12-10T14:00:00+01:00",
+    "end_date": "2026-12-10T17:00:00+01:00",
+    "full_location": "",
+    "location_name": "",
+    "address": "",
+    "city": "",
+    "department": "",
+    "zip_code": "",
+    "country_code": "",
+    "latitude": "",
+    "longitude": "",
+    "language_code": "fr",
+    "online": true,
+    "training": false,
+    "sold_out": false,
+    "kids": false,
+    "source_link": "https://www.billetweb.fr/fresque-de-la-biodiversite-en-ligne-2022?multi=17309&margin=no_margin&ref=17309&color=99ad23&parent=fresquedelabiodiversite",
+    "tickets_link": "https://www.billetweb.fr/shop.php?event=513845&margin=margin_small&color=no&ref=fresque-de-la-biodiversite-en-ligne-2022&cross_shop=17309&step=1&session=12891431",
+    "description": "La Fresque de la Biodiversit\u00e9 est un atelier ludique et coop\u00e9ratif qui a pour but de sensibiliser les participants aux enjeux de la Biodiversit\u00e9.\n\nAu cours de cet atelier, vous d\u00e9couvrirez le fonctionnement des \u00e9cosyst\u00e8mes, le r\u00f4le de la Biodiversit\u00e9 pour l'humanit\u00e9, les interactions avec les activit\u00e9s humaines et les menaces li\u00e9es \u00e0 son \u00e9rosion.\n\nCet atelier aura lieu en ligne, en utilisant un outil de visioconf\u00e9rence (Zoom) et un outil de collaboration visuelle (MURAL). La participation \u00e0 cet atelier n\u00e9cessite donc un ordinateur avec micro.\nLes informations de connexion seront envoy\u00e9es par mail avant l'atelier.\n\u00a0\nLa participation \u00e0 l'atelier est \u00e0 prix libre avec un minimum de 1\u20ac. Les montants r\u00e9colt\u00e9s sont destin\u00e9s \u00e0 financer les outils de la Fresque, des actions de sensibilisation ainsi que le d\u00e9veloppement du r\u00e9seau de la Fresque de la Biodiversit\u00e9.\n\u00a0\nLe prix libre, ce n'est pas la gratuit\u00e9 syst\u00e9matique. C'est une estimation au plus juste entre vos possibilit\u00e9s, votre situation financi\u00e8re personnelle et la valorisation du temps, du travail et des comp\u00e9tences de la personne qui d\u00e9livre l'atelier ou la formation. C'est un principe de confiance et d'\u00e9quit\u00e9 qui nous permet aussi de construire un autre mod\u00e8le de soci\u00e9t\u00e9 plus juste et plus solidaire. Par cons\u00e9quent, merci d'envisager votre participation en toute conscience.\u00a0\n\u00a0\nDur\u00e9e 3h00\n15 min Pr\u00e9sentation du concept + Icebreaker + Prise en main de l'outil Mural\n30 min Ap\u00e9ro pour comprendre le m\u00e9canisme des \u00e9cosyst\u00e8mes\u00a0\n75 min de Fresque de la Biodiversit\u00e9 et ses 5 lots de 40 cartes\n30 min de cr\u00e9ativit\u00e9 pour personnaliser et faire \u00e9merger des \u00e9motions\n30 min de restitution & d\u00e9brief & \u00e9change\n\u00a0\n\u00a0\nPour les collectivit\u00e9s territoriales un paiement par facture est possible, contactez : collectivites@fresquedelabiodiversite.org",
+    "scrape_date": "2026-12-01T15:16:11.142414+01:00"
+}
+2026-12-01 14:16:11,143 - INFO - 
+-> Processing session 4/4 https://www.billetweb.fr/shop.php?event=513845&margin=margin_small&color=no&ref=fresque-de-la-biodiversite-en-ligne-2022&cross_shop=17309&step=1&session=12916562 ...
+2026-12-01 14:16:11,153 - INFO - Successfully scraped:
+{
+    "id": "2-fresque-de-la-biodiversite-en-ligne-2022?multi=17309-12916562",
+    "workshop_type": 2,
+    "title": "EN LIGNE - Fresque de la Biodiversit\u00e9 (FR)  - avec Laurent D\u00e9callonne",
+    "start_date": "2026-12-22T18:00:00+01:00",
+    "end_date": "2026-12-22T21:00:00+01:00",
+    "full_location": "",
+    "location_name": "",
+    "address": "",
+    "city": "",
+    "department": "",
+    "zip_code": "",
+    "country_code": "",
+    "latitude": "",
+    "longitude": "",
+    "language_code": "fr",
+    "online": true,
+    "training": false,
+    "sold_out": false,
+    "kids": false,
+    "source_link": "https://www.billetweb.fr/fresque-de-la-biodiversite-en-ligne-2022?multi=17309&margin=no_margin&ref=17309&color=99ad23&parent=fresquedelabiodiversite",
+    "tickets_link": "https://www.billetweb.fr/shop.php?event=513845&margin=margin_small&color=no&ref=fresque-de-la-biodiversite-en-ligne-2022&cross_shop=17309&step=1&session=12916562",
+    "description": "La Fresque de la Biodiversit\u00e9 est un atelier ludique et coop\u00e9ratif qui a pour but de sensibiliser les participants aux enjeux de la Biodiversit\u00e9.\n\nAu cours de cet atelier, vous d\u00e9couvrirez le fonctionnement des \u00e9cosyst\u00e8mes, le r\u00f4le de la Biodiversit\u00e9 pour l'humanit\u00e9, les interactions avec les activit\u00e9s humaines et les menaces li\u00e9es \u00e0 son \u00e9rosion.\n\nCet atelier aura lieu en ligne, en utilisant un outil de visioconf\u00e9rence (Zoom) et un outil de collaboration visuelle (MURAL). La participation \u00e0 cet atelier n\u00e9cessite donc un ordinateur avec micro.\nLes informations de connexion seront envoy\u00e9es par mail avant l'atelier.\n\u00a0\nLa participation \u00e0 l'atelier est \u00e0 prix libre avec un minimum de 1\u20ac. Les montants r\u00e9colt\u00e9s sont destin\u00e9s \u00e0 financer les outils de la Fresque, des actions de sensibilisation ainsi que le d\u00e9veloppement du r\u00e9seau de la Fresque de la Biodiversit\u00e9.\n\u00a0\nLe prix libre, ce n'est pas la gratuit\u00e9 syst\u00e9matique. C'est une estimation au plus juste entre vos possibilit\u00e9s, votre situation financi\u00e8re personnelle et la valorisation du temps, du travail et des comp\u00e9tences de la personne qui d\u00e9livre l'atelier ou la formation. C'est un principe de confiance et d'\u00e9quit\u00e9 qui nous permet aussi de construire un autre mod\u00e8le de soci\u00e9t\u00e9 plus juste et plus solidaire. Par cons\u00e9quent, merci d'envisager votre participation en toute conscience.\u00a0\n\u00a0\nDur\u00e9e 3h00\n15 min Pr\u00e9sentation du concept + Icebreaker + Prise en main de l'outil Mural\n30 min Ap\u00e9ro pour comprendre le m\u00e9canisme des \u00e9cosyst\u00e8mes\u00a0\n75 min de Fresque de la Biodiversit\u00e9 et ses 5 lots de 40 cartes\n30 min de cr\u00e9ativit\u00e9 pour personnaliser et faire \u00e9merger des \u00e9motions\n30 min de restitution & d\u00e9brief & \u00e9change\n\u00a0\n\u00a0\nPour les collectivit\u00e9s territoriales un paiement par facture est possible, contactez : collectivites@fresquedelabiodiversite.org",
+    "scrape_date": "2026-12-01T15:16:11.153730+01:00"
+}
+2026-12-01 14:16:11,155 - INFO - ------------------
+Processing event https://www.billetweb.fr/essonne-91?multi=17309&margin=no_margin&ref=17309&color=99ad23&parent=fresquedelabiodiversite
+2026-12-01 14:16:16,566 - INFO - 
+-> Processing session 1/1 https://www.billetweb.fr/shop.php?event=862840&margin=margin_small&color=no&ref=essonne-91&cross_shop=17309&step=1&session=12827760 ...
+2026-12-01 14:16:16,567 - ERROR - get_dates: Thu Dec 31, 2026
+2026-12-01 14:16:16,567 - INFO - Rejecting record: Date has a bad format, unhandled by TuF (input: Thu Dec 31, 2026).
+2026-12-01 14:16:16,567 - INFO - ------------------
+Processing event https://www.billetweb.fr/eure-271?multi=17309&margin=no_margin&ref=17309&color=99ad23&parent=fresquedelabiodiversite
+2026-12-01 14:16:21,937 - INFO - 
+-> Processing session 1/1 https://www.billetweb.fr/shop.php?event=1308789&margin=margin_small&color=no&ref=eure-271&cross_shop=17309&step=1&session=12546263 ...
+2026-12-01 14:16:21,937 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-01 14:16:21,938 - INFO - Rejecting record: Date has a bad format, unhandled by TuF (input: Tue Dec 31, 2030).
+2026-12-01 14:16:21,938 - INFO - ------------------
+Processing event https://www.billetweb.fr/eure-et-loir-281?multi=17309&margin=no_margin&ref=17309&color=99ad23&parent=fresquedelabiodiversite
+2026-12-01 14:16:27,356 - INFO - 
+-> Processing session 1/1 https://www.billetweb.fr/shop.php?event=1215526&margin=margin_small&color=no&ref=eure-et-loir-281&cross_shop=17309&step=1&session=12546264 ...
+2026-12-01 14:16:27,357 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-01 14:16:27,357 - INFO - Rejecting record: Date has a bad format, unhandled by TuF (input: Tue Dec 31, 2030).
+2026-12-01 14:16:27,357 - INFO - ------------------
+Processing event https://www.billetweb.fr/finist-re-29?multi=17309&margin=no_margin&ref=17309&color=99ad23&parent=fresquedelabiodiversite
+2026-12-01 14:16:32,823 - INFO - 
+-> Processing session 1/1 https://www.billetweb.fr/shop.php?event=857306&margin=margin_small&color=no&ref=finist-re-29&cross_shop=17309&step=1&session=12546266 ...
+2026-12-01 14:16:32,824 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-01 14:16:32,824 - INFO - Rejecting record: Date has a bad format, unhandled by TuF (input: Tue Dec 31, 2030).
+2026-12-01 14:16:32,824 - INFO - ------------------
+Processing event https://www.billetweb.fr/gard-301?multi=17309&margin=no_margin&ref=17309&color=99ad23&parent=fresquedelabiodiversite
+2026-12-01 14:16:38,314 - INFO - 
+-> Processing session 1/1 https://www.billetweb.fr/shop.php?event=1412438&margin=margin_small&color=no&ref=gard-301&cross_shop=17309&step=1&session=12546267 ...
+2026-12-01 14:16:38,314 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-01 14:16:38,315 - INFO - Rejecting record: Date has a bad format, unhandled by TuF (input: Tue Dec 31, 2030).
+2026-12-01 14:16:38,315 - INFO - ------------------
+Processing event https://www.billetweb.fr/gers-321?multi=17309&margin=no_margin&ref=17309&color=99ad23&parent=fresquedelabiodiversite
+2026-12-01 14:16:43,723 - INFO - 
+-> Processing session 1/1 https://www.billetweb.fr/shop.php?event=1308805&margin=margin_small&color=no&ref=gers-321&cross_shop=17309&step=1&session=12546269 ...
+2026-12-01 14:16:43,723 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-01 14:16:43,723 - INFO - Rejecting record: Date has a bad format, unhandled by TuF (input: Tue Dec 31, 2030).
+2026-12-01 14:16:43,723 - INFO - ------------------
+Processing event https://www.billetweb.fr/gironde-33?multi=17309&margin=no_margin&ref=17309&color=99ad23&parent=fresquedelabiodiversite
+2026-12-01 14:16:49,129 - INFO - 
+-> Processing session 1/1 https://www.billetweb.fr/shop.php?event=857660&margin=margin_small&color=no&ref=gironde-33&cross_shop=17309&step=1&session=12546270 ...
+2026-12-01 14:16:49,129 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-01 14:16:49,130 - INFO - Rejecting record: Date has a bad format, unhandled by TuF (input: Tue Dec 31, 2030).
+2026-12-01 14:16:49,130 - INFO - ------------------
+Processing event https://www.billetweb.fr/haut-rhin-683?multi=17309&margin=no_margin&ref=17309&color=99ad23&parent=fresquedelabiodiversite
+2026-12-01 14:16:54,524 - INFO - 
+-> Processing session 1/1 https://www.billetweb.fr/shop.php?event=1419207&margin=margin_small&color=no&ref=haut-rhin-683&cross_shop=17309&step=1&session=12827672 ...
+2026-12-01 14:16:54,524 - ERROR - get_dates: Thu Dec 31, 2026
+2026-12-01 14:16:54,524 - INFO - Rejecting record: Date has a bad format, unhandled by TuF (input: Thu Dec 31, 2026).
+2026-12-01 14:16:54,525 - INFO - ------------------
+Processing event https://www.billetweb.fr/haute-corse-2b1?multi=17309&margin=no_margin&ref=17309&color=99ad23&parent=fresquedelabiodiversite
+2026-12-01 14:16:59,925 - INFO - 
+-> Processing session 1/1 https://www.billetweb.fr/shop.php?event=1308766&margin=margin_small&color=no&ref=haute-corse-2b1&cross_shop=17309&step=1&session=12532112 ...
+2026-12-01 14:16:59,926 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-01 14:16:59,926 - INFO - Rejecting record: Date has a bad format, unhandled by TuF (input: Tue Dec 31, 2030).
+2026-12-01 14:16:59,926 - INFO - ------------------
+Processing event https://www.billetweb.fr/haute-garonne-31?multi=17309&margin=no_margin&ref=17309&color=99ad23&parent=fresquedelabiodiversite
+2026-12-01 14:17:05,824 - INFO - 
+-> Processing session 1/1 https://www.billetweb.fr/shop.php?event=857555&margin=margin_small&color=no&ref=haute-garonne-31&cross_shop=17309&step=1&session=12546268 ...
+2026-12-01 14:17:05,824 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-01 14:17:05,825 - INFO - Rejecting record: Date has a bad format, unhandled by TuF (input: Tue Dec 31, 2030).
+2026-12-01 14:17:05,825 - INFO - ------------------
+Processing event https://www.billetweb.fr/haute-loire-431?multi=17309&margin=no_margin&ref=17309&color=99ad23&parent=fresquedelabiodiversite
+2026-12-01 14:17:11,380 - INFO - 
+-> Processing session 1/1 https://www.billetweb.fr/shop.php?event=1419150&margin=margin_small&color=no&ref=haute-loire-431&cross_shop=17309&step=1&session=12547181 ...
+2026-12-01 14:17:11,381 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-01 14:17:11,381 - INFO - Rejecting record: Date has a bad format, unhandled by TuF (input: Tue Dec 31, 2030).
+2026-12-01 14:17:11,381 - INFO - ------------------
+Processing event https://www.billetweb.fr/haute-marne-521?multi=17309&margin=no_margin&ref=17309&color=99ad23&parent=fresquedelabiodiversite
+2026-12-01 14:17:16,811 - INFO - 
+-> Processing session 1/1 https://www.billetweb.fr/shop.php?event=1279552&margin=margin_small&color=no&ref=haute-marne-521&cross_shop=17309&step=1&session=12547321 ...
+2026-12-01 14:17:16,812 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-01 14:17:16,812 - INFO - Rejecting record: Date has a bad format, unhandled by TuF (input: Tue Dec 31, 2030).
+2026-12-01 14:17:16,812 - INFO - ------------------
+Processing event https://www.billetweb.fr/haute-savoie-74?multi=17309&margin=no_margin&ref=17309&color=99ad23&parent=fresquedelabiodiversite
+2026-12-01 14:17:23,332 - INFO - 
+-> Processing session 1/2 https://www.billetweb.fr/shop.php?event=858773&margin=margin_small&color=no&ref=haute-savoie-74&cross_shop=17309&step=1&session=12757916 ...
+2026-12-01 14:17:23,355 - INFO - Successfully scraped:
+{
+    "id": "2-haute-savoie-74?multi=17309-12757916",
+    "workshop_type": 2,
+    "title": "HAUTE-SAVOIE (74)",
+    "start_date": "2026-12-09T18:00:00+01:00",
+    "end_date": "2026-12-09T21:00:00+01:00",
+    "full_location": "Les Petites Cantines Annecy, Avenue Germain Perr\u00e9ard, Annecy, France",
+    "location_name": "Les Petites Cantines Annecy",
+    "address": "13 Avenue Germain Perreard",
+    "city": "Annecy",
+    "department": "74",
+    "zip_code": "74960",
+    "country_code": "fr",
+    "latitude": "45.9098399",
+    "longitude": "6.1118992",
+    "language_code": "fr",
+    "online": false,
+    "training": false,
+    "sold_out": false,
+    "kids": false,
+    "source_link": "https://www.billetweb.fr/haute-savoie-74?multi=17309&margin=no_margin&ref=17309&color=99ad23&parent=fresquedelabiodiversite",
+    "tickets_link": "https://www.billetweb.fr/shop.php?event=858773&margin=margin_small&color=no&ref=haute-savoie-74&cross_shop=17309&step=1&session=12757916",
+    "description": "La Fresque de la Biodiversit\u00e9 est un atelier ludique et coop\u00e9ratif qui a pour but de sensibiliser le plus grand nombre\u00a0aux enjeux de la Biodiversit\u00e9.\n\nAu cours de cet atelier, vous d\u00e9couvrirez le fonctionnement des \u00e9cosyst\u00e8mes, le r\u00f4le de la Biodiversit\u00e9 pour l'humanit\u00e9, les interactions avec les activit\u00e9s humaines et les menaces li\u00e9es \u00e0 son \u00e9rosion.\n\nLa participation \u00e0 l'atelier est \u00e0 prix libre et conscient, selon votre estimation de la valeur de l'atelier, du temps consacr\u00e9 pour son organisation et vos capacit\u00e9s financi\u00e8res. Les montants r\u00e9colt\u00e9s sont destin\u00e9s \u00e0 financer les outils de la Fresque, des actions de sensibilisation ainsi que le d\u00e9veloppement du r\u00e9seau de la Fresque de la Biodiversit\u00e9.\n\u00a0\nDur\u00e9e 3h00\n15 min Pr\u00e9sentation du concept + Icebreaker\u00a0\n30 min Ap\u00e9ro pour comprendre le m\u00e9canisme des \u00e9cosyst\u00e8mes\u00a0\n75 min de Fresque de la Biodiversit\u00e9 et ses 5 lots de 40 cartes\n30 min de cr\u00e9ativit\u00e9 pour personnaliser et faire \u00e9merger des \u00e9motions\n30 min de restitution & d\u00e9brief & \u00e9change\n\u00a0\n\u00a0\nPour les collectivit\u00e9s territoriales un paiement par facture est possible, contactez : collectivites@fresquedelabiodiversite.org",
+    "scrape_date": "2026-12-01T15:17:23.355517+01:00"
+}
+2026-12-01 14:17:23,358 - INFO - 
+-> Processing session 2/2 https://www.billetweb.fr/shop.php?event=858773&margin=margin_small&color=no&ref=haute-savoie-74&cross_shop=17309&step=1&session=12827638 ...
+2026-12-01 14:17:23,358 - ERROR - get_dates: Thu Dec 31, 2026
+2026-12-01 14:17:23,358 - INFO - Rejecting record: Date has a bad format, unhandled by TuF (input: Thu Dec 31, 2026).
+2026-12-01 14:17:23,359 - INFO - ------------------
+Processing event https://www.billetweb.fr/haute-savoie-74-domino-des-cosystemes-fr?multi=17309&margin=no_margin&ref=17309&color=99ad23&parent=fresquedelabiodiversite
+2026-12-01 14:17:28,705 - INFO - 
+-> Processing session 1/1 https://www.billetweb.fr/shop.php?event=1467161&margin=margin_small&color=no&ref=haute-savoie-74-domino-des-cosystemes-fr&cross_shop=17309&step=1&session=12757404 ...
+2026-12-01 14:17:28,706 - ERROR - get_dates: Thu Dec 31, 2026
+2026-12-01 14:17:28,706 - INFO - Rejecting record: Date has a bad format, unhandled by TuF (input: Thu Dec 31, 2026).
+2026-12-01 14:17:28,706 - INFO - ------------------
+Processing event https://www.billetweb.fr/haute-sa-ne-701?multi=17309&margin=no_margin&ref=17309&color=99ad23&parent=fresquedelabiodiversite
+2026-12-01 14:17:34,129 - INFO - 
+-> Processing session 1/1 https://www.billetweb.fr/shop.php?event=1312244&margin=margin_small&color=no&ref=haute-sa-ne-701&cross_shop=17309&step=1&session=12827674 ...
+2026-12-01 14:17:34,130 - ERROR - get_dates: Thu Dec 31, 2026
+2026-12-01 14:17:34,130 - INFO - Rejecting record: Date has a bad format, unhandled by TuF (input: Thu Dec 31, 2026).
+2026-12-01 14:17:34,130 - INFO - ------------------
+Processing event https://www.billetweb.fr/haute-vienne-871?multi=17309&margin=no_margin&ref=17309&color=99ad23&parent=fresquedelabiodiversite
+2026-12-01 14:17:39,536 - INFO - 
+-> Processing session 1/1 https://www.billetweb.fr/shop.php?event=1422062&margin=margin_small&color=no&ref=haute-vienne-871&cross_shop=17309&step=1&session=12827754 ...
+2026-12-01 14:17:39,537 - ERROR - get_dates: Thu Dec 31, 2026
+2026-12-01 14:17:39,537 - INFO - Rejecting record: Date has a bad format, unhandled by TuF (input: Thu Dec 31, 2026).
+2026-12-01 14:17:39,537 - INFO - ------------------
+Processing event https://www.billetweb.fr/hautes-alpes-051?multi=17309&margin=no_margin&ref=17309&color=99ad23&parent=fresquedelabiodiversite
+2026-12-01 14:17:44,969 - INFO - 
+-> Processing session 1/1 https://www.billetweb.fr/shop.php?event=1308736&margin=margin_small&color=no&ref=hautes-alpes-051&cross_shop=17309&step=1&session=12531935 ...
+2026-12-01 14:17:44,970 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-01 14:17:44,970 - INFO - Rejecting record: Date has a bad format, unhandled by TuF (input: Tue Dec 31, 2030).
+2026-12-01 14:17:44,970 - INFO - ------------------
+Processing event https://www.billetweb.fr/hautes-pyr-n-es-65?multi=17309&margin=no_margin&ref=17309&color=99ad23&parent=fresquedelabiodiversite
+2026-12-01 14:17:50,501 - INFO - 
+-> Processing session 1/1 https://www.billetweb.fr/shop.php?event=1393429&margin=margin_small&color=no&ref=hautes-pyr-n-es-65&cross_shop=17309&step=1&session=12827666 ...
+2026-12-01 14:17:50,502 - ERROR - get_dates: Thu Dec 31, 2026
+2026-12-01 14:17:50,502 - INFO - Rejecting record: Date has a bad format, unhandled by TuF (input: Thu Dec 31, 2026).
+2026-12-01 14:17:50,502 - INFO - ------------------
+Processing event https://www.billetweb.fr/hauts-de-seine-78?multi=17309&margin=no_margin&ref=17309&color=99ad23&parent=fresquedelabiodiversite
+2026-12-01 14:17:55,927 - INFO - 
+-> Processing session 1/1 https://www.billetweb.fr/shop.php?event=907391&margin=margin_small&color=no&ref=hauts-de-seine-78&cross_shop=17309&step=1&session=12827762 ...
+2026-12-01 14:17:55,928 - ERROR - get_dates: Thu Dec 31, 2026
+2026-12-01 14:17:55,928 - INFO - Rejecting record: Date has a bad format, unhandled by TuF (input: Thu Dec 31, 2026).
+2026-12-01 14:17:55,928 - INFO - ------------------
+Processing event https://www.billetweb.fr/fresque-de-la-biodiversite-herault?multi=17309&margin=no_margin&ref=17309&color=99ad23&parent=fresquedelabiodiversite
+2026-12-01 14:18:01,343 - INFO - 
+-> Processing session 1/1 https://www.billetweb.fr/shop.php?event=857927&margin=margin_small&color=no&ref=fresque-de-la-biodiversite-herault&cross_shop=17309&step=1&session=12546284 ...
+2026-12-01 14:18:01,343 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-01 14:18:01,343 - INFO - Rejecting record: Date has a bad format, unhandled by TuF (input: Tue Dec 31, 2030).
+2026-12-01 14:18:01,343 - INFO - ------------------
+Processing event https://www.billetweb.fr/le-et-vilaine-34?multi=17309&margin=no_margin&ref=17309&color=99ad23&parent=fresquedelabiodiversite
+2026-12-01 14:18:07,861 - INFO - 
+-> Processing session 1/2 https://www.billetweb.fr/shop.php?event=858373&margin=margin_small&color=no&ref=le-et-vilaine-34&cross_shop=17309&step=1&session=12775355 ...
+2026-12-01 14:18:07,869 - INFO - Successfully scraped:
+{
+    "id": "2-le-et-vilaine-34?multi=17309-12775355",
+    "workshop_type": 2,
+    "title": "ILLE-ET-VILAINE (35) - CH\u00c2TEAUBOURG (35)",
+    "start_date": "2027-01-26T18:30:00+01:00",
+    "end_date": "2027-01-26T21:30:00+01:00",
+    "full_location": "Maison Pour Tous, 9 Rue Louis Pasteur, Ch\u00e2teaubourg, France",
+    "location_name": "Rue Louis Pasteur",
+    "address": "Rue Louis Pasteur",
+    "city": "Ch\u00e2teaubourg",
+    "department": "35",
+    "zip_code": "35220",
+    "country_code": "fr",
+    "latitude": "48.1088311",
+    "longitude": "-1.4064344",
+    "language_code": "fr",
+    "online": false,
+    "training": false,
+    "sold_out": false,
+    "kids": false,
+    "source_link": "https://www.billetweb.fr/le-et-vilaine-34?multi=17309&margin=no_margin&ref=17309&color=99ad23&parent=fresquedelabiodiversite",
+    "tickets_link": "https://www.billetweb.fr/shop.php?event=858373&margin=margin_small&color=no&ref=le-et-vilaine-34&cross_shop=17309&step=1&session=12775355",
+    "description": "La Fresque de la Biodiversit\u00e9 est un atelier ludique et coop\u00e9ratif qui a pour but de sensibiliser le plus grand nombre\u00a0aux enjeux de la Biodiversit\u00e9.\n\nAu cours de cet atelier, vous d\u00e9couvrirez le fonctionnement des \u00e9cosyst\u00e8mes, le r\u00f4le de la Biodiversit\u00e9 pour l'humanit\u00e9, les interactions avec les activit\u00e9s humaines et les menaces li\u00e9es \u00e0 son \u00e9rosion.\n\nLa participation \u00e0 l'atelier est \u00e0 prix libre et conscient, selon votre estimation de la valeur de l'atelier, du temps consacr\u00e9 pour son organisation et vos capacit\u00e9s financi\u00e8res. Les montants r\u00e9colt\u00e9s sont destin\u00e9s \u00e0 financer les outils de la Fresque, des actions de sensibilisation ainsi que le d\u00e9veloppement du r\u00e9seau de la Fresque de la Biodiversit\u00e9.\n\u00a0\nDur\u00e9e 3h00\n15 min Pr\u00e9sentation du concept + Icebreaker\u00a0\n30 min Ap\u00e9ro pour comprendre le m\u00e9canisme des \u00e9cosyst\u00e8mes\u00a0\n75 min de Fresque de la Biodiversit\u00e9 et ses 5 lots de 40 cartes\n30 min de cr\u00e9ativit\u00e9 pour personnaliser et faire \u00e9merger des \u00e9motions\n30 min de restitution & d\u00e9brief & \u00e9change\n\u00a0\n\u00a0\nPour les collectivit\u00e9s territoriales un paiement par facture est possible, contactez : collectivites@fresquedelabiodiversite.org",
+    "scrape_date": "2026-12-01T15:18:07.869342+01:00"
+}
+2026-12-01 14:18:07,870 - INFO - 
+-> Processing session 2/2 https://www.billetweb.fr/shop.php?event=858373&margin=margin_small&color=no&ref=le-et-vilaine-34&cross_shop=17309&step=1&session=12546285 ...
+2026-12-01 14:18:07,870 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-01 14:18:07,871 - INFO - Rejecting record: Date has a bad format, unhandled by TuF (input: Tue Dec 31, 2030).
+2026-12-01 14:18:07,871 - INFO - ------------------
+Processing event https://www.billetweb.fr/indre-361?multi=17309&margin=no_margin&ref=17309&color=99ad23&parent=fresquedelabiodiversite
+2026-12-01 14:18:13,304 - INFO - 
+-> Processing session 1/1 https://www.billetweb.fr/shop.php?event=1308809&margin=margin_small&color=no&ref=indre-361&cross_shop=17309&step=1&session=12546286 ...
+2026-12-01 14:18:13,304 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-01 14:18:13,304 - INFO - Rejecting record: Date has a bad format, unhandled by TuF (input: Tue Dec 31, 2030).
+2026-12-01 14:18:13,304 - INFO - ------------------
+Processing event https://www.billetweb.fr/indre-et-loire-37?multi=17309&margin=no_margin&ref=17309&color=99ad23&parent=fresquedelabiodiversite
+2026-12-01 14:18:18,722 - INFO - 
+-> Processing session 1/1 https://www.billetweb.fr/shop.php?event=858388&margin=margin_small&color=no&ref=indre-et-loire-37&cross_shop=17309&step=1&session=12546288 ...
+2026-12-01 14:18:18,722 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-01 14:18:18,723 - INFO - Rejecting record: Date has a bad format, unhandled by TuF (input: Tue Dec 31, 2030).
+2026-12-01 14:18:18,723 - INFO - ------------------
+Processing event https://www.billetweb.fr/is-re-38?multi=17309&margin=no_margin&ref=17309&color=99ad23&parent=fresquedelabiodiversite
+2026-12-01 14:18:24,193 - INFO - 
+-> Processing session 1/1 https://www.billetweb.fr/shop.php?event=858394&margin=margin_small&color=no&ref=is-re-38&cross_shop=17309&step=1&session=12546292 ...
+2026-12-01 14:18:24,194 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-01 14:18:24,194 - INFO - Rejecting record: Date has a bad format, unhandled by TuF (input: Tue Dec 31, 2030).
+2026-12-01 14:18:24,194 - INFO - ------------------
+Processing event https://www.billetweb.fr/jura-391?multi=17309&margin=no_margin&ref=17309&color=99ad23&parent=fresquedelabiodiversite
+2026-12-01 14:18:29,622 - INFO - 
+-> Processing session 1/1 https://www.billetweb.fr/shop.php?event=1439752&margin=margin_small&color=no&ref=jura-391&cross_shop=17309&step=1&session=12547175 ...
+2026-12-01 14:18:29,622 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-01 14:18:29,622 - INFO - Rejecting record: Date has a bad format, unhandled by TuF (input: Tue Dec 31, 2030).
+2026-12-01 14:18:29,623 - INFO - ------------------
+Processing event https://www.billetweb.fr/landes-401?multi=17309&margin=no_margin&ref=17309&color=99ad23&parent=fresquedelabiodiversite
+2026-12-01 14:18:35,093 - INFO - 
+-> Processing session 1/1 https://www.billetweb.fr/shop.php?event=1308815&margin=margin_small&color=no&ref=landes-401&cross_shop=17309&step=1&session=12547177 ...
+2026-12-01 14:18:35,094 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-01 14:18:35,094 - INFO - Rejecting record: Date has a bad format, unhandled by TuF (input: Tue Dec 31, 2030).
+2026-12-01 14:18:35,094 - INFO - ------------------
+Processing event https://www.billetweb.fr/loir-et-cher-411?multi=17309&margin=no_margin&ref=17309&color=99ad23&parent=fresquedelabiodiversite
+2026-12-01 14:18:40,587 - INFO - 
+-> Processing session 1/1 https://www.billetweb.fr/shop.php?event=1308816&margin=margin_small&color=no&ref=loir-et-cher-411&cross_shop=17309&step=1&session=12547178 ...
+2026-12-01 14:18:40,588 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-01 14:18:40,588 - INFO - Rejecting record: Date has a bad format, unhandled by TuF (input: Tue Dec 31, 2030).
+2026-12-01 14:18:40,588 - INFO - ------------------
+Processing event https://www.billetweb.fr/loire-421?multi=17309&margin=no_margin&ref=17309&color=99ad23&parent=fresquedelabiodiversite
+2026-12-01 14:18:45,984 - INFO - 
+-> Processing session 1/1 https://www.billetweb.fr/shop.php?event=1419148&margin=margin_small&color=no&ref=loire-421&cross_shop=17309&step=1&session=12547180 ...
+2026-12-01 14:18:45,984 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-01 14:18:45,984 - INFO - Rejecting record: Date has a bad format, unhandled by TuF (input: Tue Dec 31, 2030).
+2026-12-01 14:18:45,984 - INFO - ------------------
+Processing event https://www.billetweb.fr/loire-atlantique-44?multi=17309&margin=no_margin&ref=17309&color=99ad23&parent=fresquedelabiodiversite
+2026-12-01 14:18:51,484 - INFO - 
+-> Processing session 1/1 https://www.billetweb.fr/shop.php?event=858418&margin=margin_small&color=no&ref=loire-atlantique-44&cross_shop=17309&step=1&session=12547184 ...
+2026-12-01 14:18:51,484 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-01 14:18:51,485 - INFO - Rejecting record: Date has a bad format, unhandled by TuF (input: Tue Dec 31, 2030).
+2026-12-01 14:18:51,485 - INFO - ------------------
+Processing event https://www.billetweb.fr/loire-atlantique-44-domino-des-cosystemes-fr?multi=17309&margin=no_margin&ref=17309&color=99ad23&parent=fresquedelabiodiversite
+2026-12-01 14:18:56,954 - INFO - 
+-> Processing session 1/1 https://www.billetweb.fr/shop.php?event=1467141&margin=margin_small&color=no&ref=loire-atlantique-44-domino-des-cosystemes-fr&cross_shop=17309&step=1&session=12757407 ...
+2026-12-01 14:18:56,954 - ERROR - get_dates: Thu Dec 31, 2026
+2026-12-01 14:18:56,954 - INFO - Rejecting record: Date has a bad format, unhandled by TuF (input: Thu Dec 31, 2026).
+2026-12-01 14:18:56,956 - INFO - ------------------
+Processing event https://www.billetweb.fr/loiret-45?multi=17309&margin=no_margin&ref=17309&color=99ad23&parent=fresquedelabiodiversite
+2026-12-01 14:19:02,459 - INFO - 
+-> Processing session 1/1 https://www.billetweb.fr/shop.php?event=858421&margin=margin_small&color=no&ref=loiret-45&cross_shop=17309&step=1&session=12547186 ...
+2026-12-01 14:19:02,460 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-01 14:19:02,460 - INFO - Rejecting record: Date has a bad format, unhandled by TuF (input: Tue Dec 31, 2030).
+2026-12-01 14:19:02,460 - INFO - ------------------
+Processing event https://www.billetweb.fr/lot-461?multi=17309&margin=no_margin&ref=17309&color=99ad23&parent=fresquedelabiodiversite
+2026-12-01 14:19:07,895 - INFO - 
+-> Processing session 1/1 https://www.billetweb.fr/shop.php?event=1419152&margin=margin_small&color=no&ref=lot-461&cross_shop=17309&step=1&session=12547188 ...
+2026-12-01 14:19:07,895 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-01 14:19:07,895 - INFO - Rejecting record: Date has a bad format, unhandled by TuF (input: Tue Dec 31, 2030).
+2026-12-01 14:19:07,896 - INFO - ------------------
+Processing event https://www.billetweb.fr/lot-et-garonne-473?multi=17309&margin=no_margin&ref=17309&color=99ad23&parent=fresquedelabiodiversite
+2026-12-01 14:19:13,307 - INFO - 
+-> Processing session 1/1 https://www.billetweb.fr/shop.php?event=1419156&margin=margin_small&color=no&ref=lot-et-garonne-473&cross_shop=17309&step=1&session=12547190 ...
+2026-12-01 14:19:13,307 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-01 14:19:13,307 - INFO - Rejecting record: Date has a bad format, unhandled by TuF (input: Tue Dec 31, 2030).
+2026-12-01 14:19:13,308 - INFO - ------------------
+Processing event https://www.billetweb.fr/loz-re-481?multi=17309&margin=no_margin&ref=17309&color=99ad23&parent=fresquedelabiodiversite
+2026-12-01 14:19:18,753 - INFO - 
+-> Processing session 1/1 https://www.billetweb.fr/shop.php?event=1419160&margin=margin_small&color=no&ref=loz-re-481&cross_shop=17309&step=1&session=12547192 ...
+2026-12-01 14:19:18,755 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-01 14:19:18,755 - INFO - Rejecting record: Date has a bad format, unhandled by TuF (input: Tue Dec 31, 2030).
+2026-12-01 14:19:18,755 - INFO - ------------------
+Processing event https://www.billetweb.fr/luxembourg9?multi=17309&margin=no_margin&ref=17309&color=99ad23&parent=fresquedelabiodiversite
+2026-12-01 14:19:24,524 - INFO - 
+-> Processing session 1/1 https://www.billetweb.fr/shop.php?event=1433603&margin=margin_small&color=no&ref=luxembourg9&cross_shop=17309&step=1&session=12834732 ...
+2026-12-01 14:19:24,525 - ERROR - get_dates: Thu Dec 31, 2026
+2026-12-01 14:19:24,525 - INFO - Rejecting record: Date has a bad format, unhandled by TuF (input: Thu Dec 31, 2026).
+2026-12-01 14:19:24,525 - INFO - ------------------
+Processing event https://www.billetweb.fr/maine-et-loire-49?multi=17309&margin=no_margin&ref=17309&color=99ad23&parent=fresquedelabiodiversite
+2026-12-01 14:19:29,945 - INFO - 
+-> Processing session 1/1 https://www.billetweb.fr/shop.php?event=858433&margin=margin_small&color=no&ref=maine-et-loire-49&cross_shop=17309&step=1&session=12547255 ...
+2026-12-01 14:19:29,945 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-01 14:19:29,945 - INFO - Rejecting record: Date has a bad format, unhandled by TuF (input: Tue Dec 31, 2030).
+2026-12-01 14:19:29,945 - INFO - ------------------
+Processing event https://www.billetweb.fr/manche-50?multi=17309&margin=no_margin&ref=17309&color=99ad23&parent=fresquedelabiodiversite
+2026-12-01 14:19:35,367 - INFO - 
+-> Processing session 1/1 https://www.billetweb.fr/shop.php?event=858439&margin=margin_small&color=no&ref=manche-50&cross_shop=17309&step=1&session=12547256 ...
+2026-12-01 14:19:35,367 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-01 14:19:35,368 - INFO - Rejecting record: Date has a bad format, unhandled by TuF (input: Tue Dec 31, 2030).
+2026-12-01 14:19:35,368 - INFO - ------------------
+Processing event https://www.billetweb.fr/marne-51-domino-des-cosystemes-fr?multi=17309&margin=no_margin&ref=17309&color=99ad23&parent=fresquedelabiodiversite
+2026-12-01 14:19:40,741 - INFO - 
+-> Processing session 1/1 https://www.billetweb.fr/shop.php?event=1467129&margin=margin_small&color=no&ref=marne-51-domino-des-cosystemes-fr&cross_shop=17309&step=1&session=12757410 ...
+2026-12-01 14:19:40,741 - ERROR - get_dates: Thu Dec 31, 2026
+2026-12-01 14:19:40,741 - INFO - Rejecting record: Date has a bad format, unhandled by TuF (input: Thu Dec 31, 2026).
+2026-12-01 14:19:40,741 - INFO - ------------------
+Processing event https://www.billetweb.fr/marne-511?multi=17309&margin=no_margin&ref=17309&color=99ad23&parent=fresquedelabiodiversite
+2026-12-01 14:19:46,198 - INFO - 
+-> Processing session 1/1 https://www.billetweb.fr/shop.php?event=1439763&margin=margin_small&color=no&ref=marne-511&cross_shop=17309&step=1&session=12547319 ...
+2026-12-01 14:19:46,198 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-01 14:19:46,199 - INFO - Rejecting record: Date has a bad format, unhandled by TuF (input: Tue Dec 31, 2030).
+2026-12-01 14:19:46,199 - INFO - ------------------
+Processing event https://www.billetweb.fr/mayenne-531?multi=17309&margin=no_margin&ref=17309&color=99ad23&parent=fresquedelabiodiversite
+2026-12-01 14:19:51,666 - INFO - 
+-> Processing session 1/1 https://www.billetweb.fr/shop.php?event=1312204&margin=margin_small&color=no&ref=mayenne-531&cross_shop=17309&step=1&session=12547323 ...
+2026-12-01 14:19:51,667 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-01 14:19:51,667 - INFO - Rejecting record: Date has a bad format, unhandled by TuF (input: Tue Dec 31, 2030).
+2026-12-01 14:19:51,667 - INFO - ------------------
+Processing event https://www.billetweb.fr/meurthe-et-moselle-541?multi=17309&margin=no_margin&ref=17309&color=99ad23&parent=fresquedelabiodiversite
+2026-12-01 14:19:57,101 - INFO - 
+-> Processing session 1/1 https://www.billetweb.fr/shop.php?event=1419162&margin=margin_small&color=no&ref=meurthe-et-moselle-541&cross_shop=17309&step=1&session=12547325 ...
+2026-12-01 14:19:57,101 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-01 14:19:57,102 - INFO - Rejecting record: Date has a bad format, unhandled by TuF (input: Tue Dec 31, 2030).
+2026-12-01 14:19:57,102 - INFO - ------------------
+Processing event https://www.billetweb.fr/meuse-551?multi=17309&margin=no_margin&ref=17309&color=99ad23&parent=fresquedelabiodiversite
+2026-12-01 14:20:02,629 - INFO - 
+-> Processing session 1/1 https://www.billetweb.fr/shop.php?event=1312213&margin=margin_small&color=no&ref=meuse-551&cross_shop=17309&step=1&session=12827688 ...
+2026-12-01 14:20:02,630 - ERROR - get_dates: Thu Dec 31, 2026
+2026-12-01 14:20:02,630 - INFO - Rejecting record: Date has a bad format, unhandled by TuF (input: Thu Dec 31, 2026).
+2026-12-01 14:20:02,630 - INFO - ------------------
+Processing event https://www.billetweb.fr/morbihan-56?multi=17309&margin=no_margin&ref=17309&color=99ad23&parent=fresquedelabiodiversite
+2026-12-01 14:20:08,151 - INFO - 
+-> Processing session 1/1 https://www.billetweb.fr/shop.php?event=858469&margin=margin_small&color=no&ref=morbihan-56&cross_shop=17309&step=1&session=12827648 ...
+2026-12-01 14:20:08,151 - ERROR - get_dates: Thu Dec 31, 2026
+2026-12-01 14:20:08,151 - INFO - Rejecting record: Date has a bad format, unhandled by TuF (input: Thu Dec 31, 2026).
+2026-12-01 14:20:08,151 - INFO - ------------------
+Processing event https://www.billetweb.fr/morbihan-56-domino-des-cosystemes?multi=17309&margin=no_margin&ref=17309&color=99ad23&parent=fresquedelabiodiversite
+2026-12-01 14:20:13,714 - INFO - 
+-> Processing session 1/1 https://www.billetweb.fr/shop.php?event=1469453&margin=margin_small&color=no&ref=morbihan-56-domino-des-cosystemes&cross_shop=17309&step=1&session=12757399 ...
+2026-12-01 14:20:13,715 - ERROR - get_dates: Thu Dec 31, 2026
+2026-12-01 14:20:13,715 - INFO - Rejecting record: Date has a bad format, unhandled by TuF (input: Thu Dec 31, 2026).
+2026-12-01 14:20:13,715 - INFO - ------------------
+Processing event https://www.billetweb.fr/moselle-572?multi=17309&margin=no_margin&ref=17309&color=99ad23&parent=fresquedelabiodiversite
+2026-12-01 14:20:19,211 - INFO - 
+-> Processing session 1/1 https://www.billetweb.fr/shop.php?event=1419165&margin=margin_small&color=no&ref=moselle-572&cross_shop=17309&step=1&session=12827659 ...
+2026-12-01 14:20:19,211 - ERROR - get_dates: Thu Dec 31, 2026
+2026-12-01 14:20:19,212 - INFO - Rejecting record: Date has a bad format, unhandled by TuF (input: Thu Dec 31, 2026).
+2026-12-01 14:20:19,212 - INFO - ------------------
+Processing event https://www.billetweb.fr/mural-de-la-biodiversidad-en-linea?multi=17309&margin=no_margin&ref=17309&color=99ad23&parent=fresquedelabiodiversite
+2026-12-01 14:20:24,624 - INFO - 
+-> Processing session 1/1 https://www.billetweb.fr/shop.php?event=895235&margin=no_margin&color=635BFF&ref=mural-de-la-biodiversidad-en-linea&cross_shop=17309&step=1&session=12818275 ...
+2026-12-01 14:20:24,625 - ERROR - get_dates: Thu Dec 31, 2026
+2026-12-01 14:20:24,625 - INFO - Rejecting record: Date has a bad format, unhandled by TuF (input: Thu Dec 31, 2026).
+2026-12-01 14:20:24,625 - INFO - ------------------
+Processing event https://www.billetweb.fr/ni-vre-581?multi=17309&margin=no_margin&ref=17309&color=99ad23&parent=fresquedelabiodiversite
+2026-12-01 14:20:30,097 - INFO - 
+-> Processing session 1/1 https://www.billetweb.fr/shop.php?event=1312217&margin=margin_small&color=no&ref=ni-vre-581&cross_shop=17309&step=1&session=12827660 ...
+2026-12-01 14:20:30,098 - ERROR - get_dates: Thu Dec 31, 2026
+2026-12-01 14:20:30,098 - INFO - Rejecting record: Date has a bad format, unhandled by TuF (input: Thu Dec 31, 2026).
+2026-12-01 14:20:30,098 - INFO - ------------------
+Processing event https://www.billetweb.fr/nord-59?multi=17309&margin=no_margin&ref=17309&color=99ad23&parent=fresquedelabiodiversite
+2026-12-01 14:20:35,552 - INFO - 
+-> Processing session 1/1 https://www.billetweb.fr/shop.php?event=858490&margin=margin_small&color=no&ref=nord-59&cross_shop=17309&step=1&session=12792379 ...
+2026-12-01 14:20:35,553 - ERROR - get_dates: Thu Dec 31, 2026
+2026-12-01 14:20:35,553 - INFO - Rejecting record: Date has a bad format, unhandled by TuF (input: Thu Dec 31, 2026).
+2026-12-01 14:20:35,553 - INFO - ------------------
+Processing event https://www.billetweb.fr/oise-601?multi=17309&margin=no_margin&ref=17309&color=99ad23&parent=fresquedelabiodiversite
+2026-12-01 14:20:40,987 - INFO - 
+-> Processing session 1/1 https://www.billetweb.fr/shop.php?event=1483595&margin=margin_small&color=no&ref=oise-601&cross_shop=17309&step=1&session=12827661 ...
+2026-12-01 14:20:40,987 - ERROR - get_dates: Thu Dec 31, 2026
+2026-12-01 14:20:40,987 - INFO - Rejecting record: Date has a bad format, unhandled by TuF (input: Thu Dec 31, 2026).
+2026-12-01 14:20:40,987 - INFO - ------------------
+Processing event https://www.billetweb.fr/biodiversity-collage-online?multi=17309&margin=no_margin&ref=17309&color=99ad23&parent=fresquedelabiodiversite
+2026-12-01 14:20:48,466 - INFO - 
+-> Processing session 1/3 https://www.billetweb.fr/shop.php?event=520757&margin=margin_small&color=no&ref=biodiversity-collage-online&cross_shop=17309&step=1&session=12937564 ...
+2026-12-01 14:20:48,478 - INFO - Successfully scraped:
+{
+    "id": "2-biodiversity-collage-online?multi=17309-12937564",
+    "workshop_type": 2,
+    "title": "ONLINE - Biodiversity Collage workshop (EN)  - with Rhune Van Cleemput (Brussel timezone)",
+    "start_date": "2026-12-18T14:00:00+01:00",
+    "end_date": "2026-12-18T17:00:00+01:00",
+    "full_location": "",
+    "location_name": "",
+    "address": "",
+    "city": "",
+    "department": "",
+    "zip_code": "",
+    "country_code": "",
+    "latitude": "",
+    "longitude": "",
+    "language_code": "en",
+    "online": true,
+    "training": false,
+    "sold_out": false,
+    "kids": false,
+    "source_link": "https://www.billetweb.fr/biodiversity-collage-online?multi=17309&margin=no_margin&ref=17309&color=99ad23&parent=fresquedelabiodiversite",
+    "tickets_link": "https://www.billetweb.fr/shop.php?event=520757&margin=margin_small&color=no&ref=biodiversity-collage-online&cross_shop=17309&step=1&session=12937564",
+    "description": "Workshop held in English\n\nThe Biodiversity Collage is a playful and cooperative workshop that aims to raise awareness around the stakes of biodiversity collapsing. During this workshop, you will discover the functioning of ecosystems, the part that Biodiversity plays for the Humanity well being, the interactions with human activities and the threat regarding its erosion.\n\nThis workshop will be held online using a videoconference tool (zoom) and a collaborative tool (MURAL). The participation to this workshop requires then a computer with a functioning microphone.\nThe connection info will be sent by email before the workshop.\n\u00a0\nThe participation to the workshop is under open pricing, starting from 10\u20ac. The collected amount will be used to finance the tools of the association \"Fresque de la Biodiversit\u00e9\", actions to raise awareness as well as the development of the Fresque de la Biodiversit\u00e9 network.\n\u00a0\nLength : 3h00\n15 min Presentation of the workshop + Icebreaker + getting familiar with the tool Mural\n30 min Starter to understand the mecanism of the ecosystems\n75 min Biodiversity Collage, with 5 decks and 40 cards.\n30 min Creativity, to pimp your collage absorb the information\n30 min Restitution, debriefing and discussion",
+    "scrape_date": "2026-12-01T15:20:48.476919+01:00"
+}
+2026-12-01 14:20:48,479 - INFO - 
+-> Processing session 2/3 https://www.billetweb.fr/shop.php?event=520757&margin=margin_small&color=no&ref=biodiversity-collage-online&cross_shop=17309&step=1&session=12937574 ...
+2026-12-01 14:20:48,484 - INFO - Successfully scraped:
+{
+    "id": "2-biodiversity-collage-online?multi=17309-12937574",
+    "workshop_type": 2,
+    "title": "ONLINE - Biodiversity Collage workshop (EN)  - with Aida Othman",
+    "start_date": "2026-12-19T16:00:00+01:00",
+    "end_date": "2026-12-19T19:00:00+01:00",
+    "full_location": "",
+    "location_name": "",
+    "address": "",
+    "city": "",
+    "department": "",
+    "zip_code": "",
+    "country_code": "",
+    "latitude": "",
+    "longitude": "",
+    "language_code": "en",
+    "online": true,
+    "training": false,
+    "sold_out": false,
+    "kids": false,
+    "source_link": "https://www.billetweb.fr/biodiversity-collage-online?multi=17309&margin=no_margin&ref=17309&color=99ad23&parent=fresquedelabiodiversite",
+    "tickets_link": "https://www.billetweb.fr/shop.php?event=520757&margin=margin_small&color=no&ref=biodiversity-collage-online&cross_shop=17309&step=1&session=12937574",
+    "description": "Workshop held in English\n\nThe Biodiversity Collage is a playful and cooperative workshop that aims to raise awareness around the stakes of biodiversity collapsing. During this workshop, you will discover the functioning of ecosystems, the part that Biodiversity plays for the Humanity well being, the interactions with human activities and the threat regarding its erosion.\n\nThis workshop will be held online using a videoconference tool (zoom) and a collaborative tool (MURAL). The participation to this workshop requires then a computer with a functioning microphone.\nThe connection info will be sent by email before the workshop.\n\u00a0\nThe participation to the workshop is under open pricing, starting from 10\u20ac. The collected amount will be used to finance the tools of the association \"Fresque de la Biodiversit\u00e9\", actions to raise awareness as well as the development of the Fresque de la Biodiversit\u00e9 network.\n\u00a0\nLength : 3h00\n15 min Presentation of the workshop + Icebreaker + getting familiar with the tool Mural\n30 min Starter to understand the mecanism of the ecosystems\n75 min Biodiversity Collage, with 5 decks and 40 cards.\n30 min Creativity, to pimp your collage absorb the information\n30 min Restitution, debriefing and discussion",
+    "scrape_date": "2026-12-01T15:20:48.484075+01:00"
+}
+2026-12-01 14:20:48,485 - INFO - 
+-> Processing session 3/3 https://www.billetweb.fr/shop.php?event=520757&margin=margin_small&color=no&ref=biodiversity-collage-online&cross_shop=17309&step=1&session=12775260 ...
+2026-12-01 14:20:48,485 - ERROR - get_dates: Thu Dec 31, 2026
+2026-12-01 14:20:48,485 - INFO - Rejecting record: Date has a bad format, unhandled by TuF (input: Thu Dec 31, 2026).
+2026-12-01 14:20:48,485 - INFO - ------------------
+Processing event https://www.billetweb.fr/orne-611?multi=17309&margin=no_margin&ref=17309&color=99ad23&parent=fresquedelabiodiversite
+2026-12-01 14:20:53,854 - INFO - 
+-> Processing session 1/1 https://www.billetweb.fr/shop.php?event=1312220&margin=margin_small&color=no&ref=orne-611&cross_shop=17309&step=1&session=12827662 ...
+2026-12-01 14:20:53,854 - ERROR - get_dates: Thu Dec 31, 2026
+2026-12-01 14:20:53,854 - INFO - Rejecting record: Date has a bad format, unhandled by TuF (input: Thu Dec 31, 2026).
+2026-12-01 14:20:53,854 - INFO - ------------------
+Processing event https://www.billetweb.fr/paris-75?multi=17309&margin=no_margin&ref=17309&color=99ad23&parent=fresquedelabiodiversite
+2026-12-01 14:21:00,526 - INFO - 
+-> Processing session 1/2 https://www.billetweb.fr/shop.php?event=858776&margin=margin_small&color=no&ref=paris-75&cross_shop=17309&step=1&session=12890036 ...
+2026-12-01 14:21:00,534 - INFO - Successfully scraped:
+{
+    "id": "2-paris-75?multi=17309-12890036",
+    "workshop_type": 2,
+    "title": "PARIS (75) - PARIS (04)",
+    "start_date": "2026-12-05T14:30:00+01:00",
+    "end_date": "2026-12-05T17:30:00+01:00",
+    "full_location": "Acad\u00e9mie du Climat, Place Baudoyer, Paris, France",
+    "location_name": "Acad\u00e9mie du Climat",
+    "address": "2 Place Baudoyer",
+    "city": "Paris",
+    "department": "75",
+    "zip_code": "75004",
+    "country_code": "fr",
+    "latitude": "48.8561484",
+    "longitude": "2.3557819",
+    "language_code": "fr",
+    "online": false,
+    "training": false,
+    "sold_out": false,
+    "kids": false,
+    "source_link": "https://www.billetweb.fr/paris-75?multi=17309&margin=no_margin&ref=17309&color=99ad23&parent=fresquedelabiodiversite",
+    "tickets_link": "https://www.billetweb.fr/shop.php?event=858776&margin=margin_small&color=no&ref=paris-75&cross_shop=17309&step=1&session=12890036",
+    "description": "La Fresque de la Biodiversit\u00e9 est un atelier ludique et coop\u00e9ratif qui a pour but de sensibiliser le plus grand nombre\u00a0aux enjeux de la Biodiversit\u00e9.\n\nAu cours de cet atelier, vous d\u00e9couvrirez le fonctionnement des \u00e9cosyst\u00e8mes, le r\u00f4le de la Biodiversit\u00e9 pour l'humanit\u00e9, les interactions avec les activit\u00e9s humaines et les menaces li\u00e9es \u00e0 son \u00e9rosion.\n\nLa participation \u00e0 l'atelier est \u00e0 prix libre et conscient, selon votre estimation de la valeur de l'atelier, du temps consacr\u00e9 pour son organisation et vos capacit\u00e9s financi\u00e8res. Les montants r\u00e9colt\u00e9s sont destin\u00e9s \u00e0 financer les outils de la Fresque, des actions de sensibilisation ainsi que le d\u00e9veloppement du r\u00e9seau de la Fresque de la Biodiversit\u00e9.\n\u00a0\nDur\u00e9e 3h00\n15 min Pr\u00e9sentation du concept + Icebreaker\u00a0\n30 min Ap\u00e9ro pour comprendre le m\u00e9canisme des \u00e9cosyst\u00e8mes\u00a0\n75 min de Fresque de la Biodiversit\u00e9 et ses 5 lots de 40 cartes\n30 min de cr\u00e9ativit\u00e9 pour personnaliser et faire \u00e9merger des \u00e9motions\n30 min de restitution & d\u00e9brief & \u00e9change\n\u00a0\nL'atelier est \u00e0 montant libre \u00e0 partir de 1 \u20ac : donnez ce qui vous semble \u00eatre juste pour soutenir l'association, reconna\u00eetre la valeur de l'atelier et du temps pass\u00e9, et selon vos moyens :\u00a0\nAvec 5 \u20ac, vous couvrez les frais d'organisation des ateliers\nAvec 15 \u20ac, vous couvrez les frais d'organisation des ateliers et permettez \u00e0 l'association de continuer \u00e0 exercer son activit\u00e9\u00a0\nAvec 30 \u20ac, vous couvrez les frais d'organisation des ateliers, permettez \u00e0 l'association de d\u00e9velopper son activit\u00e9 et soutenez la sensibilisation de nouveaux publics\nTarif recommand\u00e9 pour les entreprises : entre 120 \u20ac et 150 \u20ac / personne (dans la limite de 2 salari\u00e9s par entreprise)\n\u00a0\nPour les collectivit\u00e9s territoriales un paiement par facture est possible, contactez : collectivites@fresquedelabiodiversite.org",
+    "scrape_date": "2026-12-01T15:21:00.534632+01:00"
+}
+2026-12-01 14:21:00,536 - INFO - 
+-> Processing session 2/2 https://www.billetweb.fr/shop.php?event=858776&margin=margin_small&color=no&ref=paris-75&cross_shop=17309&step=1&session=12611492 ...
+2026-12-01 14:21:00,543 - INFO - Successfully scraped:
+{
+    "id": "2-paris-75?multi=17309-12611492",
+    "workshop_type": 2,
+    "title": "PARIS (75) - PARIS (15)",
+    "start_date": "2026-12-16T09:30:00+01:00",
+    "end_date": "2026-12-16T12:30:00+01:00",
+    "full_location": "Espace Art Contemporain Frans Kracjberg, 21 Avenue du Maine, Paris",
+    "location_name": "",
+    "address": "21 Avenue du Maine",
+    "city": "Paris",
+    "department": "75",
+    "zip_code": "75015",
+    "country_code": "fr",
+    "latitude": "48.8434555",
+    "longitude": "2.3207262",
+    "language_code": "fr",
+    "online": false,
+    "training": false,
+    "sold_out": false,
+    "kids": false,
+    "source_link": "https://www.billetweb.fr/paris-75?multi=17309&margin=no_margin&ref=17309&color=99ad23&parent=fresquedelabiodiversite",
+    "tickets_link": "https://www.billetweb.fr/shop.php?event=858776&margin=margin_small&color=no&ref=paris-75&cross_shop=17309&step=1&session=12611492",
+    "description": "La Fresque de la Biodiversit\u00e9 est un atelier ludique et coop\u00e9ratif qui a pour but de sensibiliser le plus grand nombre\u00a0aux enjeux de la Biodiversit\u00e9.\n\nAu cours de cet atelier, vous d\u00e9couvrirez le fonctionnement des \u00e9cosyst\u00e8mes, le r\u00f4le de la Biodiversit\u00e9 pour l'humanit\u00e9, les interactions avec les activit\u00e9s humaines et les menaces li\u00e9es \u00e0 son \u00e9rosion.\n\nLa participation \u00e0 l'atelier est \u00e0 prix libre et conscient, selon votre estimation de la valeur de l'atelier, du temps consacr\u00e9 pour son organisation et vos capacit\u00e9s financi\u00e8res. Les montants r\u00e9colt\u00e9s sont destin\u00e9s \u00e0 financer les outils de la Fresque, des actions de sensibilisation ainsi que le d\u00e9veloppement du r\u00e9seau de la Fresque de la Biodiversit\u00e9.\n\u00a0\nDur\u00e9e 3h00\n15 min Pr\u00e9sentation du concept + Icebreaker\u00a0\n30 min Ap\u00e9ro pour comprendre le m\u00e9canisme des \u00e9cosyst\u00e8mes\u00a0\n75 min de Fresque de la Biodiversit\u00e9 et ses 5 lots de 40 cartes\n30 min de cr\u00e9ativit\u00e9 pour personnaliser et faire \u00e9merger des \u00e9motions\n30 min de restitution & d\u00e9brief & \u00e9change\n\u00a0\nL'atelier est \u00e0 montant libre \u00e0 partir de 1 \u20ac : donnez ce qui vous semble \u00eatre juste pour soutenir l'association, reconna\u00eetre la valeur de l'atelier et du temps pass\u00e9, et selon vos moyens :\u00a0\nAvec 5 \u20ac, vous couvrez les frais d'organisation des ateliers\nAvec 15 \u20ac, vous couvrez les frais d'organisation des ateliers et permettez \u00e0 l'association de continuer \u00e0 exercer son activit\u00e9\u00a0\nAvec 30 \u20ac, vous couvrez les frais d'organisation des ateliers, permettez \u00e0 l'association de d\u00e9velopper son activit\u00e9 et soutenez la sensibilisation de nouveaux publics\nTarif recommand\u00e9 pour les entreprises : entre 120 \u20ac et 150 \u20ac / personne (dans la limite de 2 salari\u00e9s par entreprise)\n\u00a0\nPour les collectivit\u00e9s territoriales un paiement par facture est possible, contactez : collectivites@fresquedelabiodiversite.org",
+    "scrape_date": "2026-12-01T15:21:00.543083+01:00"
+}
+2026-12-01 14:21:00,544 - INFO - ------------------
+Processing event https://www.billetweb.fr/paris-75-domino-des-cosystemes?multi=17309&margin=no_margin&ref=17309&color=99ad23&parent=fresquedelabiodiversite
+2026-12-01 14:21:06,398 - INFO - 
+-> Processing session 1/1 https://www.billetweb.fr/shop.php?event=1475715&margin=margin_small&color=no&ref=paris-75-domino-des-cosystemes&cross_shop=17309&step=1&session=12775390 ...
+2026-12-01 14:21:06,398 - ERROR - get_dates: Thu Dec 31, 2026
+2026-12-01 14:21:06,398 - INFO - Rejecting record: Date has a bad format, unhandled by TuF (input: Thu Dec 31, 2026).
+2026-12-01 14:21:06,399 - INFO - ------------------
+Processing event https://www.billetweb.fr/pas-de-calais-62?multi=17309&margin=no_margin&ref=17309&color=99ad23&parent=fresquedelabiodiversite
+2026-12-01 14:21:11,930 - INFO - 
+-> Processing session 1/1 https://www.billetweb.fr/shop.php?event=858502&margin=margin_small&color=no&ref=pas-de-calais-62&cross_shop=17309&step=1&session=12827663 ...
+2026-12-01 14:21:11,932 - ERROR - get_dates: Thu Dec 31, 2026
+2026-12-01 14:21:11,932 - INFO - Rejecting record: Date has a bad format, unhandled by TuF (input: Thu Dec 31, 2026).
+2026-12-01 14:21:11,932 - INFO - ------------------
+Processing event https://www.billetweb.fr/puy-de-d-me-631?multi=17309&margin=no_margin&ref=17309&color=99ad23&parent=fresquedelabiodiversite
+2026-12-01 14:21:17,513 - INFO - 
+-> Processing session 1/1 https://www.billetweb.fr/shop.php?event=1312222&margin=margin_small&color=no&ref=puy-de-d-me-631&cross_shop=17309&step=1&session=12827664 ...
+2026-12-01 14:21:17,514 - ERROR - get_dates: Thu Dec 31, 2026
+2026-12-01 14:21:17,515 - INFO - Rejecting record: Date has a bad format, unhandled by TuF (input: Thu Dec 31, 2026).
+2026-12-01 14:21:17,515 - INFO - ------------------
+Processing event https://www.billetweb.fr/pyr-n-es-atlantiques-64?multi=17309&margin=no_margin&ref=17309&color=99ad23&parent=fresquedelabiodiversite
+2026-12-01 14:21:22,944 - INFO - 
+-> Processing session 1/1 https://www.billetweb.fr/shop.php?event=858511&margin=margin_small&color=no&ref=pyr-n-es-atlantiques-64&cross_shop=17309&step=1&session=12827665 ...
+2026-12-01 14:21:22,944 - ERROR - get_dates: Thu Dec 31, 2026
+2026-12-01 14:21:22,945 - INFO - Rejecting record: Date has a bad format, unhandled by TuF (input: Thu Dec 31, 2026).
+2026-12-01 14:21:22,945 - INFO - ------------------
+Processing event https://www.billetweb.fr/pyr-n-es-orientales-662?multi=17309&margin=no_margin&ref=17309&color=99ad23&parent=fresquedelabiodiversite
+2026-12-01 14:21:28,381 - INFO - 
+-> Processing session 1/1 https://www.billetweb.fr/shop.php?event=1419203&margin=margin_small&color=no&ref=pyr-n-es-orientales-662&cross_shop=17309&step=1&session=12827670 ...
+2026-12-01 14:21:28,381 - ERROR - get_dates: Thu Dec 31, 2026
+2026-12-01 14:21:28,381 - INFO - Rejecting record: Date has a bad format, unhandled by TuF (input: Thu Dec 31, 2026).
+2026-12-01 14:21:28,381 - INFO - ------------------
+Processing event https://www.billetweb.fr/rh-ne-69-domino-des-cosystemes-fr?multi=17309&margin=no_margin&ref=17309&color=99ad23&parent=fresquedelabiodiversite
+2026-12-01 14:21:34,016 - INFO - 
+-> Processing session 1/1 https://www.billetweb.fr/shop.php?event=1467104&margin=margin_small&color=no&ref=rh-ne-69-domino-des-cosystemes-fr&cross_shop=17309&step=1&session=12757411 ...
+2026-12-01 14:21:34,017 - ERROR - get_dates: Thu Dec 31, 2026
+2026-12-01 14:21:34,017 - INFO - Rejecting record: Date has a bad format, unhandled by TuF (input: Thu Dec 31, 2026).
+2026-12-01 14:21:34,017 - INFO - ------------------
+Processing event https://www.billetweb.fr/rh-ne-69-liste-dattente?multi=17309&margin=no_margin&ref=17309&color=99ad23&parent=fresquedelabiodiversite
+2026-12-01 14:21:39,436 - INFO - 
+-> Processing session 1/1 https://www.billetweb.fr/shop.php?event=1480044&margin=margin_small&color=no&ref=rh-ne-69-liste-dattente&cross_shop=17309&step=1&session=12804432 ...
+2026-12-01 14:21:39,437 - ERROR - get_dates: Mon Dec 31, 2029
+2026-12-01 14:21:39,437 - INFO - Rejecting record: Date has a bad format, unhandled by TuF (input: Mon Dec 31, 2029).
+2026-12-01 14:21:39,437 - INFO - ------------------
+Processing event https://www.billetweb.fr/sarthe-72?multi=17309&margin=no_margin&ref=17309&color=99ad23&parent=fresquedelabiodiversite
+2026-12-01 14:21:44,858 - INFO - 
+-> Processing session 1/1 https://www.billetweb.fr/shop.php?event=858767&margin=margin_small&color=no&ref=sarthe-72&cross_shop=17309&step=1&session=12827681 ...
+2026-12-01 14:21:44,859 - ERROR - get_dates: Thu Dec 31, 2026
+2026-12-01 14:21:44,859 - INFO - Rejecting record: Date has a bad format, unhandled by TuF (input: Thu Dec 31, 2026).
+2026-12-01 14:21:44,859 - INFO - ------------------
+Processing event https://www.billetweb.fr/savoie-732?multi=17309&margin=no_margin&ref=17309&color=99ad23&parent=fresquedelabiodiversite
+2026-12-01 14:21:50,325 - INFO - 
+-> Processing session 1/1 https://www.billetweb.fr/shop.php?event=1350830&margin=margin_small&color=no&ref=savoie-732&cross_shop=17309&step=1&session=12827690 ...
+2026-12-01 14:21:50,325 - ERROR - get_dates: Thu Dec 31, 2026
+2026-12-01 14:21:50,325 - INFO - Rejecting record: Date has a bad format, unhandled by TuF (input: Thu Dec 31, 2026).
+2026-12-01 14:21:50,326 - INFO - ------------------
+Processing event https://www.billetweb.fr/sa-ne-et-loire-711?multi=17309&margin=no_margin&ref=17309&color=99ad23&parent=fresquedelabiodiversite
+2026-12-01 14:21:55,745 - INFO - 
+-> Processing session 1/1 https://www.billetweb.fr/shop.php?event=858613&margin=margin_small&color=no&ref=sa-ne-et-loire-711&cross_shop=17309&step=1&session=12827676 ...
+2026-12-01 14:21:55,747 - ERROR - get_dates: Thu Dec 31, 2026
+2026-12-01 14:21:55,747 - INFO - Rejecting record: Date has a bad format, unhandled by TuF (input: Thu Dec 31, 2026).
+2026-12-01 14:21:55,747 - INFO - ------------------
+Processing event https://www.billetweb.fr/seine-et-marne-77?multi=17309&margin=no_margin&ref=17309&color=99ad23&parent=fresquedelabiodiversite
+2026-12-01 14:22:01,284 - INFO - 
+-> Processing session 1/1 https://www.billetweb.fr/shop.php?event=858785&margin=margin_small&color=no&ref=seine-et-marne-77&cross_shop=17309&step=1&session=12827740 ...
+2026-12-01 14:22:01,285 - ERROR - get_dates: Thu Dec 31, 2026
+2026-12-01 14:22:01,285 - INFO - Rejecting record: Date has a bad format, unhandled by TuF (input: Thu Dec 31, 2026).
+2026-12-01 14:22:01,285 - INFO - ------------------
+Processing event https://www.billetweb.fr/seine-maritime-76?multi=17309&margin=no_margin&ref=17309&color=99ad23&parent=fresquedelabiodiversite
+2026-12-01 14:22:06,731 - INFO - 
+-> Processing session 1/1 https://www.billetweb.fr/shop.php?event=858779&margin=margin_small&color=no&ref=seine-maritime-76&cross_shop=17309&step=1&session=12827691 ...
+2026-12-01 14:22:06,731 - ERROR - get_dates: Thu Dec 31, 2026
+2026-12-01 14:22:06,732 - INFO - Rejecting record: Date has a bad format, unhandled by TuF (input: Thu Dec 31, 2026).
+2026-12-01 14:22:06,732 - INFO - ------------------
+Processing event https://www.billetweb.fr/seine-saint-denis-93?multi=17309&margin=no_margin&ref=17309&color=99ad23&parent=fresquedelabiodiversite
+2026-12-01 14:22:12,362 - INFO - 
+-> Processing session 1/1 https://www.billetweb.fr/shop.php?event=862846&margin=margin_small&color=no&ref=seine-saint-denis-93&cross_shop=17309&step=1&session=12757413 ...
+2026-12-01 14:22:12,363 - ERROR - get_dates: Thu Dec 31, 2026
+2026-12-01 14:22:12,363 - INFO - Rejecting record: Date has a bad format, unhandled by TuF (input: Thu Dec 31, 2026).
+2026-12-01 14:22:12,364 - INFO - ------------------
+Processing event https://www.billetweb.fr/seine-saint-denis-931?multi=17309&margin=no_margin&ref=17309&color=99ad23&parent=fresquedelabiodiversite
+2026-12-01 14:22:18,121 - INFO - 
+-> Processing session 1/1 https://www.billetweb.fr/shop.php?event=1484018&margin=margin_small&color=no&ref=seine-saint-denis-931&cross_shop=17309&step=1&session=12829762 ...
+2026-12-01 14:22:18,121 - ERROR - get_dates: Thu Dec 31, 2026
+2026-12-01 14:22:18,122 - INFO - Rejecting record: Date has a bad format, unhandled by TuF (input: Thu Dec 31, 2026).
+2026-12-01 14:22:18,122 - INFO - ------------------
+Processing event https://www.billetweb.fr/somme-801?multi=17309&margin=no_margin&ref=17309&color=99ad23&parent=fresquedelabiodiversite
+2026-12-01 14:22:23,612 - INFO - 
+-> Processing session 1/1 https://www.billetweb.fr/shop.php?event=1315893&margin=margin_small&color=no&ref=somme-801&cross_shop=17309&step=1&session=12827745 ...
+2026-12-01 14:22:23,612 - ERROR - get_dates: Thu Dec 31, 2026
+2026-12-01 14:22:23,612 - INFO - Rejecting record: Date has a bad format, unhandled by TuF (input: Thu Dec 31, 2026).
+2026-12-01 14:22:23,612 - INFO - ------------------
+Processing event https://www.billetweb.fr/tarn-813?multi=17309&margin=no_margin&ref=17309&color=99ad23&parent=fresquedelabiodiversite
+2026-12-01 14:22:29,014 - INFO - 
+-> Processing session 1/1 https://www.billetweb.fr/shop.php?event=1372342&margin=margin_small&color=no&ref=tarn-813&cross_shop=17309&step=1&session=12827747 ...
+2026-12-01 14:22:29,014 - ERROR - get_dates: Thu Dec 31, 2026
+2026-12-01 14:22:29,014 - INFO - Rejecting record: Date has a bad format, unhandled by TuF (input: Thu Dec 31, 2026).
+2026-12-01 14:22:29,015 - INFO - ------------------
+Processing event https://www.billetweb.fr/tarn-et-garonne-821?multi=17309&margin=no_margin&ref=17309&color=99ad23&parent=fresquedelabiodiversite
+2026-12-01 14:22:34,423 - INFO - 
+-> Processing session 1/1 https://www.billetweb.fr/shop.php?event=1315898&margin=margin_small&color=no&ref=tarn-et-garonne-821&cross_shop=17309&step=1&session=12827748 ...
+2026-12-01 14:22:34,423 - ERROR - get_dates: Thu Dec 31, 2026
+2026-12-01 14:22:34,424 - INFO - Rejecting record: Date has a bad format, unhandled by TuF (input: Thu Dec 31, 2026).
+2026-12-01 14:22:34,424 - INFO - ------------------
+Processing event https://www.billetweb.fr/territoire-de-belfort-901?multi=17309&margin=no_margin&ref=17309&color=99ad23&parent=fresquedelabiodiversite
+2026-12-01 14:22:39,977 - INFO - 
+-> Processing session 1/1 https://www.billetweb.fr/shop.php?event=1315929&margin=margin_small&color=no&ref=territoire-de-belfort-901&cross_shop=17309&step=1&session=12827759 ...
+2026-12-01 14:22:39,978 - ERROR - get_dates: Thu Dec 31, 2026
+2026-12-01 14:22:39,978 - INFO - Rejecting record: Date has a bad format, unhandled by TuF (input: Thu Dec 31, 2026).
+2026-12-01 14:22:39,978 - INFO - ------------------
+Processing event https://www.billetweb.fr/val-doise-951?multi=17309&margin=no_margin&ref=17309&color=99ad23&parent=fresquedelabiodiversite
+2026-12-01 14:22:45,538 - INFO - 
+-> Processing session 1/1 https://www.billetweb.fr/shop.php?event=1422073&margin=margin_small&color=no&ref=val-doise-951&cross_shop=17309&step=1&session=12548631 ...
+2026-12-01 14:22:45,538 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-01 14:22:45,538 - INFO - Rejecting record: Date has a bad format, unhandled by TuF (input: Tue Dec 31, 2030).
+2026-12-01 14:22:45,538 - INFO - ------------------
+Processing event https://www.billetweb.fr/val-de-marne-94?multi=17309&margin=no_margin&ref=17309&color=99ad23&parent=fresquedelabiodiversite
+2026-12-01 14:22:50,895 - INFO - 
+-> Processing session 1/1 https://www.billetweb.fr/shop.php?event=862849&margin=margin_small&color=no&ref=val-de-marne-94&cross_shop=17309&step=1&session=12827763 ...
+2026-12-01 14:22:50,897 - ERROR - get_dates: Thu Dec 31, 2026
+2026-12-01 14:22:50,897 - INFO - Rejecting record: Date has a bad format, unhandled by TuF (input: Thu Dec 31, 2026).
+2026-12-01 14:22:50,897 - INFO - ------------------
+Processing event https://www.billetweb.fr/var-83?multi=17309&margin=no_margin&ref=17309&color=99ad23&parent=fresquedelabiodiversite
+2026-12-01 14:22:56,343 - INFO - 
+-> Processing session 1/1 https://www.billetweb.fr/shop.php?event=862825&margin=margin_small&color=no&ref=var-83&cross_shop=17309&step=1&session=12613406 ...
+2026-12-01 14:22:56,343 - ERROR - get_dates: Thu Dec 31, 2026
+2026-12-01 14:22:56,343 - INFO - Rejecting record: Date has a bad format, unhandled by TuF (input: Thu Dec 31, 2026).
+2026-12-01 14:22:56,343 - INFO - ------------------
+Processing event https://www.billetweb.fr/vaucluse-841?multi=17309&margin=no_margin&ref=17309&color=99ad23&parent=fresquedelabiodiversite
+2026-12-01 14:23:01,814 - INFO - 
+-> Processing session 1/1 https://www.billetweb.fr/shop.php?event=1391213&margin=margin_small&color=no&ref=vaucluse-841&cross_shop=17309&step=1&session=12827749 ...
+2026-12-01 14:23:01,815 - ERROR - get_dates: Thu Dec 31, 2026
+2026-12-01 14:23:01,815 - INFO - Rejecting record: Date has a bad format, unhandled by TuF (input: Thu Dec 31, 2026).
+2026-12-01 14:23:01,815 - INFO - ------------------
+Processing event https://www.billetweb.fr/fresque-biodiversite-vendee?multi=17309&margin=no_margin&ref=17309&color=99ad23&parent=fresquedelabiodiversite
+2026-12-01 14:23:07,336 - INFO - 
+-> Processing session 1/1 https://www.billetweb.fr/shop.php?event=862816&margin=margin_small&color=no&ref=fresque-biodiversite-vendee&cross_shop=17309&step=1&session=12827750 ...
+2026-12-01 14:23:07,337 - ERROR - get_dates: Thu Dec 31, 2026
+2026-12-01 14:23:07,337 - INFO - Rejecting record: Date has a bad format, unhandled by TuF (input: Thu Dec 31, 2026).
+2026-12-01 14:23:07,337 - INFO - ------------------
+Processing event https://www.billetweb.fr/vienne-866?multi=17309&margin=no_margin&ref=17309&color=99ad23&parent=fresquedelabiodiversite
+2026-12-01 14:23:12,836 - INFO - 
+-> Processing session 1/1 https://www.billetweb.fr/shop.php?event=1422058&margin=margin_small&color=no&ref=vienne-866&cross_shop=17309&step=1&session=12827752 ...
+2026-12-01 14:23:12,837 - ERROR - get_dates: Thu Dec 31, 2026
+2026-12-01 14:23:12,837 - INFO - Rejecting record: Date has a bad format, unhandled by TuF (input: Thu Dec 31, 2026).
+2026-12-01 14:23:12,837 - INFO - ------------------
+Processing event https://www.billetweb.fr/vosges-881?multi=17309&margin=no_margin&ref=17309&color=99ad23&parent=fresquedelabiodiversite
+2026-12-01 14:23:18,309 - INFO - 
+-> Processing session 1/1 https://www.billetweb.fr/shop.php?event=1315922&margin=margin_small&color=no&ref=vosges-881&cross_shop=17309&step=1&session=12827757 ...
+2026-12-01 14:23:18,310 - ERROR - get_dates: Thu Dec 31, 2026
+2026-12-01 14:23:18,310 - INFO - Rejecting record: Date has a bad format, unhandled by TuF (input: Thu Dec 31, 2026).
+2026-12-01 14:23:18,310 - INFO - ------------------
+Processing event https://www.billetweb.fr/yonne-891?multi=17309&margin=no_margin&ref=17309&color=99ad23&parent=fresquedelabiodiversite
+2026-12-01 14:23:23,658 - INFO - 
+-> Processing session 1/1 https://www.billetweb.fr/shop.php?event=1279554&margin=margin_small&color=no&ref=yonne-891&cross_shop=17309&step=1&session=12827758 ...
+2026-12-01 14:23:23,659 - ERROR - get_dates: Thu Dec 31, 2026
+2026-12-01 14:23:23,659 - INFO - Rejecting record: Date has a bad format, unhandled by TuF (input: Thu Dec 31, 2026).
+2026-12-01 14:23:23,659 - INFO - ------------------
+Processing event https://www.billetweb.fr/yvelines-78?multi=17309&margin=no_margin&ref=17309&color=99ad23&parent=fresquedelabiodiversite
+2026-12-01 14:23:29,116 - INFO - 
+-> Processing session 1/1 https://www.billetweb.fr/shop.php?event=858791&margin=margin_small&color=no&ref=yvelines-78&cross_shop=17309&step=1&session=12827744 ...
+2026-12-01 14:23:29,116 - ERROR - get_dates: Thu Dec 31, 2026
+2026-12-01 14:23:29,117 - INFO - Rejecting record: Date has a bad format, unhandled by TuF (input: Thu Dec 31, 2026).
+2026-12-01 14:23:29,219 - INFO - Browser closed successfully
+2026-12-01 14:23:29,260 - INFO - Saved 903 geocode cache entries to .geocode_cache.json
+2026-12-01 14:23:30,245 - INFO - Scraping data from eventbrite (new template)
+2026-12-01 14:23:30,749 - INFO - Playwright stealth browser initialized successfully
+2026-12-01 14:23:30,937 - INFO - ==================
+Processing page {'name': 'Circular Economy Collage', 'url': 'https://www.eventbrite.fr/o/fresque-de-leconomie-circulaire-68155531313', 'type': 'scraper', 'id': 300}
+2026-12-01 14:23:36,270 - INFO - Extracted 2 links from __NEXT_DATA__ (total: 2, has_more: False)
+2026-12-01 14:23:36,271 - INFO - Total links collected: 2
+2026-12-01 14:23:36,271 - INFO - 
+-> Processing https://www.eventbrite.fr/e/circular-economy-collage-in-beijing-china-tickets-2005004349984 ...
+2026-12-01 14:23:43,632 - ERROR - get_address: Address not found (input: 18 Gong Ti Xi Lu, 三里屯 Chao Yang Qu, Bei Jing Shi, Chine, 100020).
+2026-12-01 14:23:43,633 - INFO - Rejecting record: Address not found (input: 18 Gong Ti Xi Lu, 三里屯 Chao Yang Qu, Bei Jing Shi, Chine, 100020)..
+2026-12-01 14:23:43,633 - INFO - 
+-> Processing https://www.eventbrite.fr/e/circular-economy-collage-online-tickets-2005279019528 ...
+2026-12-01 14:24:20,882 - INFO - Successfully scraped https://www.eventbrite.fr/e/circular-economy-collage-online-tickets-2005279019528
+{
+    "id": "300-2005279019528",
+    "workshop_type": 300,
+    "title": "Circular Economy Collage online",
+    "start_date": "2026-12-21T13:30:00+01:00",
+    "end_date": "2026-12-21T16:30:00+01:00",
+    "full_location": "",
+    "location_name": "",
+    "address": "",
+    "city": "",
+    "department": "",
+    "zip_code": "",
+    "country_code": "",
+    "latitude": "",
+    "longitude": "",
+    "language_code": "en",
+    "online": true,
+    "training": false,
+    "sold_out": false,
+    "kids": false,
+    "source_link": "https://www.eventbrite.fr/e/circular-economy-collage-online-tickets-2005279019528",
+    "tickets_link": "https://www.eventbrite.fr/e/circular-economy-collage-online-tickets-2005279019528",
+    "description": "A fun and educational workshop using collective intelligence to explain the issues surrounding our use of natural resources.",
+    "scrape_date": "2026-12-01T15:24:20.869898+01:00"
+}
+2026-12-01 14:24:20,980 - INFO - Browser closed successfully
+2026-12-01 14:24:21,014 - INFO - Saved 903 geocode cache entries to .geocode_cache.json
