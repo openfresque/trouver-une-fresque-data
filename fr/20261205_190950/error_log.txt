@@ -1,0 +1,140 @@
+2026-12-05 19:10:25,811 - ERROR - get_address: Address not found (input: Centre culturel - Théâtre des Mazades, 10 Avenue des Mazades, 31200 Toulouse, Franc).
+2026-12-05 19:10:25,865 - ERROR - get_address: Address not found (input: Centre culturel - Théâtre des Mazades, 10 Avenue des Mazades, 31200 Toulouse, Franc).
+2026-12-05 19:10:25,866 - ERROR - get_address: Address not found (input: Centre culturel - Théâtre des Mazades, 10 Avenue des Mazades, 31200 Toulouse, Franc).
+2026-12-05 19:10:25,866 - ERROR - get_address: Address not found (input: Centre culturel - Théâtre des Mazades, 10 Avenue des Mazades, 31200 Toulouse, Franc).
+2026-12-05 19:10:25,866 - ERROR - get_address: Address not found (input: Centre culturel - Théâtre des Mazades, 10 Avenue des Mazades, 31200 Toulouse, Franc).
+2026-12-05 19:10:25,866 - ERROR - get_address: Address not found (input: Centre culturel - Théâtre des Mazades, 10 Avenue des Mazades, 31200 Toulouse, Franc).
+2026-12-05 19:10:25,867 - ERROR - get_address: Address not found (input: Centre culturel - Théâtre des Mazades, 10 Avenue des Mazades, 31200 Toulouse, Franc).
+2026-12-05 19:10:43,995 - ERROR - get_address: Address not found (input: Immeuble le Quadri, 47 Avenue des Pays Bas, Rennes, France / 3ème étage).
+2026-12-05 19:12:32,395 - ERROR - get_address: Address not found (input: La Maison du Zéro Déchet, Passage Jaqueline Giraud, Paris, France).
+2026-12-05 19:12:36,952 - ERROR - get_address: Address "{'tourism': "Muséum d'Histoire Naturelle", 'locality': 'Rue Espérandieu', 'quarter': 'Les Cinq-Avenues', 'suburb': 'Marseille 4e Arrondissement', 'city': 'Marseille', 'municipality': 'Marseille', 'county': 'Bouches-du-Rhône', 'ISO3166-2-lvl6': 'FR-13', 'state': "Provence-Alpes-Côte d'Azur", 'ISO3166-2-lvl4': 'FR-PAC', 'region': 'France métropolitaine', 'postcode': '13004', 'country': 'France', 'country_code': 'fr'}" has a bad road format, unhandled by TuF (input: Muséum d'histoire naturelle de Marseille, Rue Espérandieu, Marseille, France).
+2026-12-05 19:13:03,133 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-05 19:13:08,417 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-05 19:13:13,699 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-05 19:13:18,970 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-05 19:13:24,255 - ERROR - get_dates: Thu Dec 31, 2026
+2026-12-05 19:13:29,529 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-05 19:13:34,796 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-05 19:13:40,064 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-05 19:13:45,303 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-05 19:13:50,635 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-05 19:13:56,300 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-05 19:14:02,697 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-05 19:14:08,071 - ERROR - get_dates: Thu Dec 31, 2026
+2026-12-05 19:14:13,405 - ERROR - get_dates: Thu Dec 31, 2026
+2026-12-05 19:14:18,746 - ERROR - get_dates: Thu Dec 31, 2026
+2026-12-05 19:14:24,157 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-05 19:14:29,385 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-05 19:14:34,644 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-05 19:14:39,891 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-05 19:14:45,164 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-05 19:14:50,485 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-05 19:14:55,852 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-05 19:15:01,138 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-05 19:15:06,440 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-05 19:15:11,701 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-05 19:15:17,046 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-05 19:15:22,424 - ERROR - get_dates: Thu Dec 31, 2026
+2026-12-05 19:15:27,694 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-05 19:15:33,160 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-05 19:15:38,225 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-05 19:15:43,535 - ERROR - get_dates: Thu Dec 31, 2026
+2026-12-05 19:15:56,171 - ERROR - get_dates: Thu Dec 31, 2026
+2026-12-05 19:16:01,526 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-05 19:16:07,049 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-05 19:16:12,395 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-05 19:16:17,701 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-05 19:16:23,003 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-05 19:16:28,266 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-05 19:16:33,544 - ERROR - get_dates: Thu Dec 31, 2026
+2026-12-05 19:16:38,852 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-05 19:16:44,213 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-05 19:16:49,521 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-05 19:16:54,776 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-05 19:17:01,259 - ERROR - get_dates: Thu Dec 31, 2026
+2026-12-05 19:17:06,461 - ERROR - get_dates: Thu Dec 31, 2026
+2026-12-05 19:17:11,823 - ERROR - get_dates: Thu Dec 31, 2026
+2026-12-05 19:17:17,155 - ERROR - get_dates: Thu Dec 31, 2026
+2026-12-05 19:17:22,466 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-05 19:17:27,868 - ERROR - get_dates: Thu Dec 31, 2026
+2026-12-05 19:17:33,127 - ERROR - get_dates: Thu Dec 31, 2026
+2026-12-05 19:17:38,468 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-05 19:17:46,233 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-05 19:17:50,668 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-05 19:17:55,972 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-05 19:18:01,240 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-05 19:18:06,574 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-05 19:18:11,880 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-05 19:18:17,222 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-05 19:18:22,544 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-05 19:18:27,844 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-05 19:18:33,130 - ERROR - get_dates: Thu Dec 31, 2026
+2026-12-05 19:18:38,538 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-05 19:18:43,863 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-05 19:18:51,140 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-05 19:18:56,518 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-05 19:19:01,828 - ERROR - get_dates: Thu Dec 31, 2026
+2026-12-05 19:19:07,090 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-05 19:19:12,423 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-05 19:19:17,771 - ERROR - get_dates: Thu Dec 31, 2026
+2026-12-05 19:19:23,056 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-05 19:19:28,353 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-05 19:19:33,632 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-05 19:19:40,936 - ERROR - get_dates: Thu Dec 31, 2026
+2026-12-05 19:19:47,274 - ERROR - get_dates: Thu Dec 31, 2026
+2026-12-05 19:19:52,525 - ERROR - get_dates: Thu Dec 31, 2026
+2026-12-05 19:19:57,789 - ERROR - get_dates: Thu Dec 31, 2026
+2026-12-05 19:20:03,125 - ERROR - get_dates: Thu Dec 31, 2026
+2026-12-05 19:20:08,953 - ERROR - get_dates: Thu Dec 31, 2026
+2026-12-05 19:20:14,308 - ERROR - get_dates: Thu Dec 31, 2026
+2026-12-05 19:20:19,561 - ERROR - get_dates: Thu Dec 31, 2026
+2026-12-05 19:20:27,026 - ERROR - get_dates: Thu Dec 31, 2026
+2026-12-05 19:20:32,303 - ERROR - get_dates: Thu Dec 31, 2026
+2026-12-05 19:20:43,322 - ERROR - get_dates: Thu Dec 31, 2026
+2026-12-05 19:20:48,676 - ERROR - get_dates: Thu Dec 31, 2026
+2026-12-05 19:20:53,999 - ERROR - get_dates: Thu Dec 31, 2026
+2026-12-05 19:20:59,266 - ERROR - get_dates: Thu Dec 31, 2026
+2026-12-05 19:21:04,555 - ERROR - get_dates: Thu Dec 31, 2026
+2026-12-05 19:21:09,809 - ERROR - get_dates: Thu Dec 31, 2026
+2026-12-05 19:21:15,099 - ERROR - get_dates: Mon Dec 31, 2029
+2026-12-05 19:21:20,356 - ERROR - get_dates: Thu Dec 31, 2026
+2026-12-05 19:21:25,646 - ERROR - get_dates: Thu Dec 31, 2026
+2026-12-05 19:21:31,160 - ERROR - get_dates: Thu Dec 31, 2026
+2026-12-05 19:21:36,485 - ERROR - get_dates: Thu Dec 31, 2026
+2026-12-05 19:21:41,770 - ERROR - get_dates: Thu Dec 31, 2026
+2026-12-05 19:21:47,089 - ERROR - get_dates: Thu Dec 31, 2026
+2026-12-05 19:21:52,345 - ERROR - get_dates: Thu Dec 31, 2026
+2026-12-05 19:21:57,644 - ERROR - get_dates: Thu Dec 31, 2026
+2026-12-05 19:22:02,939 - ERROR - get_dates: Thu Dec 31, 2026
+2026-12-05 19:22:08,265 - ERROR - get_dates: Thu Dec 31, 2026
+2026-12-05 19:22:13,554 - ERROR - get_dates: Thu Dec 31, 2026
+2026-12-05 19:22:18,840 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-05 19:22:24,114 - ERROR - get_dates: Thu Dec 31, 2026
+2026-12-05 19:22:29,345 - ERROR - get_dates: Thu Dec 31, 2026
+2026-12-05 19:22:34,640 - ERROR - get_dates: Thu Dec 31, 2026
+2026-12-05 19:22:39,910 - ERROR - get_dates: Thu Dec 31, 2026
+2026-12-05 19:22:45,178 - ERROR - get_dates: Thu Dec 31, 2026
+2026-12-05 19:22:50,476 - ERROR - get_dates: Thu Dec 31, 2026
+2026-12-05 19:22:55,755 - ERROR - get_dates: Thu Dec 31, 2026
+2026-12-05 19:23:01,072 - ERROR - get_dates: Thu Dec 31, 2026
+2026-12-05 19:23:16,159 - ERROR - get_address: Address not found (input: So Watt ! Tiers-lieu, 35-37 Avenue du Maréchal de Lattre de Tassigny, Saint-André-l).
+2026-12-05 19:24:20,568 - ERROR - get_address: Address not found (input: ).
+2026-12-05 19:24:55,947 - ERROR - get_address: Address not found (input: Le Récif, 68 rue Sainte 2eme étage 13001 Marseille).
+2026-12-05 19:25:17,327 - ERROR - get_address: Address not found (input: Le Grand Bain, Salle 20, 20 Allée de la Maison Rouge, Nantes).
+2026-12-05 19:25:33,046 - ERROR - get_dates: Wed Jun 19, 2024 to Fri Dec 31, 2027
+2026-12-05 19:26:34,948 - ERROR - get_address: Address not found (input: Domaines Vinet, Domaine de La Quilla, 44690 La Haye-Fouassière, France).
+2026-12-05 19:29:28,798 - ERROR - get_address: Address not found (input: Villefranque  — adresse communiquée aux inscrits par Isabelle Glotain).
+2026-12-05 19:29:34,624 - ERROR - get_address: Address "{'house_number': '22', 'administrative': 'Avenue Jean Janvier', 'city_district': 'Quartiers Centre', 'city': 'Rennes', 'municipality': 'Rennes', 'county': 'Ille-et-Vilaine', 'ISO3166-2-lvl6': 'FR-35', 'state': 'Bretagne', 'ISO3166-2-lvl4': 'FR-BRE', 'region': 'France métropolitaine', 'postcode': '35000', 'country': 'France', 'country_code': 'fr'}" has a bad road format, unhandled by TuF (input: Novotel Spa Rennes Centre Gare, 22 Avenue Jean Janvier).
+2026-12-05 19:30:09,151 - ERROR - get_address: Address not found (input: 5, boulevard Vincent Gâche Bâtiment Sigma 2000 44200 NANTES).
+2026-12-05 19:30:36,093 - ERROR - get_dates: Thu Dec 31, 2026
+2026-12-05 19:30:40,279 - ERROR - get_dates: Thu Dec 31, 2026
+2026-12-05 19:32:04,629 - ERROR - get_address: Address not found (input: Novotel Rennes Centre Gare).
+2026-12-05 19:33:42,198 - ERROR - get_address: Address not found (input: Ancienne mairie de Belberaud au 1er étage).
+2026-12-05 19:35:35,671 - ERROR - get_address: Address not found (input: Association Propolis).
+2026-12-05 19:38:07,177 - ERROR - get_address: Address "{'village': 'Fontenay-sur-Eure', 'municipality': 'Chartres', 'county': 'Eure-et-Loir', 'ISO3166-2-lvl6': 'FR-28', 'state': 'Centre-Val de Loire', 'ISO3166-2-lvl4': 'FR-CVL', 'region': 'France métropolitaine', 'postcode': '28630', 'country': 'France', 'country_code': 'fr'}" has a bad road format, unhandled by TuF (input:  Salle des fêtes , Fontenay-sur-Eure, France).
+2026-12-05 19:38:32,022 - ERROR - get_address: Address "{'village': 'Ambres', 'municipality': 'Castres', 'county': 'Tarn', 'ISO3166-2-lvl6': 'FR-81', 'state': 'Occitanie', 'ISO3166-2-lvl4': 'FR-OCC', 'region': 'France métropolitaine', 'postcode': '81500', 'country': 'France', 'country_code': 'fr'}" has a bad road format, unhandled by TuF (input:  Salle communale - le grès , 81500 Ambres, France).
+2026-12-05 19:38:42,200 - ERROR - get_address: Address "{'house_number': '28', 'administrative': 'Avenue Jean Janvier', 'city_district': 'Quartiers Centre', 'city': 'Rennes', 'municipality': 'Rennes', 'county': 'Ille-et-Vilaine', 'ISO3166-2-lvl6': 'FR-35', 'state': 'Bretagne', 'ISO3166-2-lvl4': 'FR-BRE', 'region': 'France métropolitaine', 'postcode': '35000', 'country': 'France', 'country_code': 'fr'}" has a bad road format, unhandled by TuF (input:  Campanile rennes centre gare , 28 Av. Jean Janvier, Rennes, France).
+2026-12-05 19:38:47,527 - ERROR - get_address: Address "{'house_number': '28', 'administrative': 'Avenue Jean Janvier', 'city_district': 'Quartiers Centre', 'city': 'Rennes', 'municipality': 'Rennes', 'county': 'Ille-et-Vilaine', 'ISO3166-2-lvl6': 'FR-35', 'state': 'Bretagne', 'ISO3166-2-lvl4': 'FR-BRE', 'region': 'France métropolitaine', 'postcode': '35000', 'country': 'France', 'country_code': 'fr'}" has a bad road format, unhandled by TuF (input:  Campanile rennes centre gare , 28 Av. Jean Janvier, Rennes, France).
+2026-12-05 19:48:39,399 - ERROR - get_address: Address not found (input: 
+      Tiers lieu La Générale
+     23 Allée des Artisans 64600 Anglet France ).
