@@ -1,0 +1,125 @@
+2026-12-17 13:13:30,794 - ERROR - get_address: Address not found (input: Centre culturel - Théâtre des Mazades, 10 Avenue des Mazades, 31200 Toulouse, Franc).
+2026-12-17 13:13:30,795 - ERROR - get_address: Address not found (input: Centre culturel - Théâtre des Mazades, 10 Avenue des Mazades, 31200 Toulouse, Franc).
+2026-12-17 13:13:30,796 - ERROR - get_address: Address not found (input: Centre culturel - Théâtre des Mazades, 10 Avenue des Mazades, 31200 Toulouse, Franc).
+2026-12-17 13:13:30,797 - ERROR - get_address: Address not found (input: Centre culturel - Théâtre des Mazades, 10 Avenue des Mazades, 31200 Toulouse, Franc).
+2026-12-17 13:13:30,802 - ERROR - get_address: Address not found (input: Centre culturel - Théâtre des Mazades, 10 Avenue des Mazades, 31200 Toulouse, Franc).
+2026-12-17 13:13:30,804 - ERROR - get_address: Address not found (input: Centre culturel - Théâtre des Mazades, 10 Avenue des Mazades, 31200 Toulouse, Franc).
+2026-12-17 13:14:16,619 - ERROR - get_address: Address "{'village': 'Sérignan-du-Comtat', 'municipality': 'Carpentras', 'county': 'Vaucluse', 'ISO3166-2-lvl6': 'FR-84', 'state': "Provence-Alpes-Côte d'Azur", 'ISO3166-2-lvl4': 'FR-PAC', 'region': 'France métropolitaine', 'postcode': '84830', 'country': 'France', 'country_code': 'fr'}" has a bad road format, unhandled by TuF (input: Le Naturoptère, Sérignan-du-Comtat, France).
+2026-12-17 13:15:02,623 - ERROR - get_dates: Wed Jun 30, 2027
+2026-12-17 13:15:08,229 - ERROR - get_dates: Wed Jun 30, 2027
+2026-12-17 13:15:13,665 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-17 13:15:19,199 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-17 13:15:24,773 - ERROR - get_dates: Thu Dec 31, 2026
+2026-12-17 13:15:30,150 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-17 13:15:35,595 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-17 13:15:41,009 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-17 13:15:46,537 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-17 13:15:51,980 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-17 13:15:57,487 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-17 13:16:02,943 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-17 13:16:08,441 - ERROR - get_dates: Wed Jun 30, 2027
+2026-12-17 13:16:14,057 - ERROR - get_dates: Thu Dec 31, 2026
+2026-12-17 13:16:19,505 - ERROR - get_dates: Thu Dec 31, 2026
+2026-12-17 13:16:24,951 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-17 13:16:30,499 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-17 13:16:35,989 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-17 13:16:41,420 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-17 13:16:46,845 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-17 13:16:52,348 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-17 13:16:57,747 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-17 13:17:03,221 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-17 13:17:08,692 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-17 13:17:14,104 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-17 13:17:19,591 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-17 13:17:24,970 - ERROR - get_dates: Wed Jun 30, 2027
+2026-12-17 13:17:30,422 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-17 13:17:36,444 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-17 13:17:41,976 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-17 13:17:47,355 - ERROR - get_dates: Thu Dec 31, 2026
+2026-12-17 13:17:58,237 - ERROR - get_dates: Wed Jun 30, 2027
+2026-12-17 13:18:03,732 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-17 13:18:09,162 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-17 13:18:14,683 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-17 13:18:20,148 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-17 13:18:25,722 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-17 13:18:31,668 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-17 13:18:37,123 - ERROR - get_dates: Wed Jun 30, 2027
+2026-12-17 13:18:42,562 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-17 13:18:48,612 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-17 13:18:54,045 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-17 13:18:59,513 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-17 13:19:05,154 - ERROR - get_dates: Wed Jun 30, 2027
+2026-12-17 13:19:10,728 - ERROR - get_dates: Thu Dec 31, 2026
+2026-12-17 13:19:16,245 - ERROR - get_dates: Wed Jun 30, 2027
+2026-12-17 13:19:21,761 - ERROR - get_dates: Wed Jun 30, 2027
+2026-12-17 13:19:27,277 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-17 13:19:32,673 - ERROR - get_dates: Wed Jun 30, 2027
+2026-12-17 13:19:38,200 - ERROR - get_dates: Wed Jun 30, 2027
+2026-12-17 13:19:43,669 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-17 13:19:50,111 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-17 13:19:55,580 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-17 13:20:00,966 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-17 13:20:06,427 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-17 13:20:11,921 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-17 13:20:17,394 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-17 13:20:22,876 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-17 13:20:28,289 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-17 13:20:33,734 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-17 13:20:39,180 - ERROR - get_dates: Thu Dec 31, 2026
+2026-12-17 13:20:44,736 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-17 13:20:50,162 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-17 13:20:55,667 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-17 13:21:01,140 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-17 13:21:07,101 - ERROR - get_dates: Wed Jun 30, 2027
+2026-12-17 13:21:12,610 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-17 13:21:18,010 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-17 13:21:23,456 - ERROR - get_dates: Thu Dec 31, 2026
+2026-12-17 13:21:28,815 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-17 13:21:34,242 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-17 13:21:39,765 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-17 13:21:45,491 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-17 13:21:50,870 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-17 13:21:56,379 - ERROR - get_dates: Thu Dec 31, 2026
+2026-12-17 13:22:01,755 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-17 13:22:07,204 - ERROR - get_dates: Thu Dec 31, 2026
+2026-12-17 13:22:12,672 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-17 13:22:17,998 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-17 13:22:23,519 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-17 13:22:31,001 - ERROR - get_dates: Thu Dec 31, 2026
+2026-12-17 13:22:36,419 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-17 13:22:47,839 - ERROR - get_dates: Thu Dec 31, 2026
+2026-12-17 13:22:53,386 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-17 13:22:58,779 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-17 13:23:04,215 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-17 13:23:09,804 - ERROR - get_dates: Wed Jun 30, 2027
+2026-12-17 13:23:15,284 - ERROR - get_dates: Thu Dec 31, 2026
+2026-12-17 13:23:20,665 - ERROR - get_dates: Mon Dec 31, 2029
+2026-12-17 13:23:26,101 - ERROR - get_dates: Wed Jun 30, 2027
+2026-12-17 13:23:31,491 - ERROR - get_dates: Wed Jun 30, 2027
+2026-12-17 13:23:36,978 - ERROR - get_dates: Wed Jun 30, 2027
+2026-12-17 13:23:42,394 - ERROR - get_dates: Wed Jun 30, 2027
+2026-12-17 13:23:47,880 - ERROR - get_dates: Wed Jun 30, 2027
+2026-12-17 13:23:53,561 - ERROR - get_dates: Thu Dec 31, 2026
+2026-12-17 13:23:59,058 - ERROR - get_dates: Wed Jun 30, 2027
+2026-12-17 13:24:04,458 - ERROR - get_dates: Wed Jun 30, 2027
+2026-12-17 13:24:09,922 - ERROR - get_dates: Wed Jun 30, 2027
+2026-12-17 13:24:15,365 - ERROR - get_dates: Wed Jun 30, 2027
+2026-12-17 13:24:20,876 - ERROR - get_dates: Wed Jun 30, 2027
+2026-12-17 13:24:26,248 - ERROR - get_dates: Tue Dec 31, 2030
+2026-12-17 13:24:31,635 - ERROR - get_dates: Wed Jun 30, 2027
+2026-12-17 13:24:37,025 - ERROR - get_dates: Wed Jun 30, 2027
+2026-12-17 13:24:42,556 - ERROR - get_dates: Wed Jun 30, 2027
+2026-12-17 13:24:48,044 - ERROR - get_dates: Wed Jun 30, 2027
+2026-12-17 13:24:53,599 - ERROR - get_dates: Wed Jun 30, 2027
+2026-12-17 13:24:59,077 - ERROR - get_dates: Wed Jun 30, 2027
+2026-12-17 13:25:04,591 - ERROR - get_dates: Wed Jun 30, 2027
+2026-12-17 13:25:10,048 - ERROR - get_dates: Wed Jun 30, 2027
+2026-12-17 13:27:27,814 - ERROR - get_address: Address not found (input: Le Récif, 68 rue Sainte 2eme étage 13001 Marseille).
+2026-12-17 13:27:36,549 - ERROR - get_address: Address not found (input: ).
+2026-12-17 13:27:57,659 - ERROR - get_address: Address not found (input: Le Grand Bain, Salle 20, 20 Allée de la Maison Rouge, Nantes).
+2026-12-17 13:30:32,721 - ERROR - get_dates: Thu Dec 31, 2026
+2026-12-17 13:30:36,998 - ERROR - get_dates: Thu Dec 31, 2026
+2026-12-17 13:30:54,275 - ERROR - get_address: Address not found (input: 5, boulevard Vincent Gâche Bâtiment Sigma 2000 44200 NANTES).
+2026-12-17 13:32:48,865 - ERROR - get_address: Address not found (input: https://us02web.zoom.us/j/5237374613?pwd=SVhLZnIxcU5ZQkRpSjlLU2w4b3BoZz09 ).
+2026-12-17 13:32:48,865 - ERROR - get_address: Address not found (input: https://us02web.zoom.us/j/5237374613?pwd=SVhLZnIxcU5ZQkRpSjlLU2w4b3BoZz09).
+2026-12-17 13:32:48,865 - ERROR - get_address: Address not found (input: https://us02web.zoom.us/j/5237374613?pwd=SVhLZnIxcU5ZQkRpSjlLU2w4b3BoZz09).
